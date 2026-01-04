@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Lên lịch đi nhậu & Chốt địa điểm",
+    "dialogue": "Nam: Hế lô ae, hnay có kèo j k? Đang vã quá 🍺\nTùng: T đang ở cty, chắc tầm 7h mới lượn đc.\nNam: Thế 7h30 nhậu nhá. Quán cũ chỗ đường láng ấy.\nLan: Quán đó hnay đóng cửa sửa r mng ơi. T đi qua thấy treo biển.\nNam: Vãi, s đen v? Thế qua quán bia hơi gần ngã tư sở đi.\nTùng: Quán đó đông lắm, sợ k có chỗ đâu.\nLan: Hay qua lẩu nướng chỗ Nguyễn Trãi đi, t có voucher giảm 20% nè 🥩\nNam: Ok lun, deal hời vãi. Check xem còn bàn k bà.\nLan: Đang ib shop... Đợi xíu...\nLan: Họ bảo còn bàn tầng 2 nha, t book lun r.\nTùng: Chốt nhá. Mà ai qua đón t k? Xe t đang thủng lốp r 😭\nNam: T tiện đường nè, tí t qua. Tầm 7h15 có mặt ở cổng cty m nhé.\nTùng: Ok tks m nha. Cứu tinh vãi.\nLan: Mng nhớ đến đúng h, voucher chỉ áp dụng trc 8h thui đó.\nNam: Biết r khổ lắm nói mãi. Kkk.\nTùng: Gút chóp bà Lan.\nNam: Thêm thèng Hùng nữa k?\nLan: Nó bảo hnay đi kỉ niệm vs ngy r, k đi đc đâu.\nTùng: Sợ ngy vãi, thui kệ nó đi.\nNam: Ok, chốt 3 người. See ya!",
+    "summary": "Nam, Tùng và Lan lên kế hoạch đi nhậu vào lúc 19:30 tại quán lẩu nướng ở Nguyễn Trãi để dùng voucher giảm giá 20%. Nam sẽ đón Tùng tại công ty lúc 19:15. Nhóm chốt 3 người tham gia do Hùng bận việc riêng.",
+    "difficulty": "Easy - Entity extraction (Time, Place, Participant)"
+  },
+  {
+    "id": 2,
+    "topic": "Fix lỗi code Server gấp",
+    "dialogue": "Hoàng (PM): @An @Bình check gấp cái API login, khách kêu k vào đc r 🆘\nAn: Đang check log... Bình ơi ông có vừa đẩy j lên k?\nBình: Có đẩy cái update middleware lúc nãy á, s v?\nAn: Toang r, lỗi 500 trắng xoá luôn nè. Rollback lẹ đi.\nHoàng (PM): S kì v? Test kĩ chưa mà đã đẩy r Bình?\nBình: T test local ok mà ta... Đợi t rollback bản cũ cái.\nAn: Chắc do xung đột thư viện mới r.\nHoàng (PM): Bao lâu thì xong? Sếp đang đứng sau lưng t nè 💀\nBình: Đang revert... 2p nữa nhé.\nAn: @Bình rollback xong t check lại cho chắc r mới báo sếp.\nBình: Xong r đó An, check đi.\nAn: Ok, bản cũ chạy lại r. Hết lỗi 500.\nHoàng (PM): Phù... May thế. Thế nguyên nhân là j?\nBình: Để t check lại kĩ cái lib mới, chắc do version k khớp trên server.\nAn: Lần sau ông check môi trường staging trc đi nhé, đừng đẩy thẳng v.\nBình: Sr ae, t ẩu quá. T sẽ check lại r báo cáo sau.\nHoàng (PM): Ok, An theo dõi log thêm 15p nữa nhé. Có j báo t.\nAn: Gật đầu. Đang watch log r.\nBình: Cảm ơn ae cứu bồ 🙏",
+    "summary": "Hoàng (PM) thông báo lỗi API đăng nhập khiến khách hàng không thể truy cập. An xác định lỗi 500 do bản update middleware của Bình gây ra. Bình đã tiến hành rollback về bản cũ thành công. Nhóm thống nhất sẽ kiểm tra kỹ nguyên nhân trên Staging trước khi triển khai lại.",
+    "difficulty": "Medium - Action items & Technical context"
+  },
+  {
+    "id": 3,
+    "topic": "Đòi nợ & Thanh toán tiền trà sữa",
+    "dialogue": "Linh: Alo mng ơi, trả tiền trà sữa hnay cho t với nèo 💸\nLinh: List đây: Mai 55k, Tuấn 40k, My 60k (có topping).\nMai: Ok Linh, t chuyển khoản r á. Check nhé.\nTuấn: T k có banking, mai t gửi tiền mặt đc k?\nLinh: Thôi chuyển đi ông, t đang cần tiền trả nợ 😭\nTuấn: Thế để t nhờ thèng Nam chuyển hộ. Nam ơi giúp t cái.\nNam: Đã chuyển hộ Tuấn 40k r nhé Linh.\nLinh: Đã nhận của Mai và Nam (cho Tuấn). Còn My đâu nhỉ?\nMy: Đợi xíu, t đang bận tí. 5p nữa t chuyển.\nLinh: Mng lưu ý là trà sữa hnay đc giảm 10% nên t trừ luôn vô giá r đó.\nMy: Ủa s t tận 60k lận? T đặt trà ô long mà.\nLinh: Bà thêm trân châu trắng vs kem cheese mà, quên à?\nMy: À ừ nhở, sry t lú quá. Đã bank r đó Linh.\nLinh: Ok nhận đủ r nhé mng. Tks mng nhìu nhìu ❤️\nTuấn: Mai t trả tiền mặt cho Nam nhé.\nNam: Ok m, k vội.",
+    "summary": "Linh thu tiền trà sữa từ nhóm bạn (Mai, Tuấn, My) sau khi đã trừ chiết khấu 10%. Mai và My chuyển khoản trực tiếp, trong khi Nam chuyển khoản hộ Tuấn. Cuối cùng Linh đã nhận đủ tiền từ tất cả mọi người.",
+    "difficulty": "Medium - Math logic & Person-entity mapping"
+  },
+  {
+    "id": 4,
+    "topic": "Họp nhóm làm bài tập lớn",
+    "dialogue": "Nhóm trưởng: Mng ơi, t7 này deadline nộp outline bài tập lớn r á.\nHòa: T làm xong phần mở đầu r, tí t gửi link drive cho mng check.\nKhang: T chịu trách nhiệm phần 2 nhưng đang bí quá, ai hỗ trợ t k?\nNhóm trưởng: @Hòa rảnh k hỗ trợ Khang xíu, phần đó quan trọng á.\nHòa: Ok, để t xem thử Khang đang làm tới đâu r.\nLâm: Còn phần kết luận vs slide để t lo cho.\nNhóm trưởng: Ok Lâm. Mà mng nhớ check format theo mẫu của thầy nhé, k là bị trừ điểm oan á.\nKhang: Thầy yêu cầu font j mng nhở?\nLâm: Times New Roman, size 13, căn lề 2.5cm nha ông.\nNhóm trưởng: Tối t5 mng call qua Zalo chốt lại lần cuối trc khi nộp nha.\nHòa: Ok.\nKhang: Nhất trí.\nLâm: Tầm mấy h nhở?\nNhóm trưởng: 9h tối cho thong thả.\nLâm: Gút chóp.",
+    "summary": "Nhóm thảo luận về bài tập lớn sắp tới. Hòa hoàn thành phần mở đầu và hỗ trợ Khang làm phần 2. Lâm phụ trách kết luận và slide. Nhóm trưởng nhắc nhở về định dạng văn bản và chốt lịch họp Zalo vào 21:00 tối thứ Năm để hoàn thiện bài trước deadline thứ Bảy.",
+    "difficulty": "Easy - Task delegation"
+  },
+  {
+    "id": 5,
+    "topic": "Khiếu nại đơn hàng Shopee",
+    "dialogue": "Khách: Shop ơi, s đơn hàng #12345 t nhận đc bị vỡ màn hình r? 😡\nShop: Dạ chào bạn, shop rất tiếc về sự cố này. Bạn vui lòng gửi ảnh/video unbox giúp shop ạ.\nKhách: (Gửi ảnh vỡ nát) Đây nhé, t vừa mở ra thấy luôn, đóng gói sơ sài vãi.\nShop: Dạ shop đã xem ảnh. Có vẻ do bên vận chuyển va đập mạnh ạ.\nKhách: T k biết, shop phải giải quyết đi chứ t mất tiền mà.\nShop: Dạ bạn yên tâm. Bên shop sẽ hỗ trợ đổi mới 100% cho mình ạ.\nKhách: Giờ t cần gấp để tặng sinh nhật, đổi thì bao lâu nhận đc?\nShop: Nếu shop gửi hnay thì chắc 2 ngày nữa bạn nhận đc ạ. Bạn ở HN đúng k?\nKhách: Ừ đúng r. Thế phí ship bên nào chịu?\nShop: Dạ shop sẽ chịu toàn bộ phí ship đổi trả ạ. Bạn nhấn 'Trả hàng/Hoàn tiền' trên app giúp shop nha.\nKhách: Ok, t làm r đó. Shop xác nhận lẹ giúp t.\nShop: Dạ shop đã xác nhận. Bạn gửi hàng lại cho shipper nhé. Rất xin lỗi bạn về trải nghiệm này ạ.\nKhách: Ok, hy vọng lần này đóng gói kĩ hộ cái.\nShop: Dạ chắc chắn ạ. Shop tặng bạn thêm 1 voucher 20k cho đơn sau nhé.",
+    "summary": "Khách hàng khiếu nại về việc đơn hàng bị vỡ màn hình khi nhận. Shop thừa nhận lỗi do vận chuyển và đồng ý đổi mới hoàn toàn, chịu toàn bộ chi phí vận chuyển. Khách hàng thực hiện quy trình trả hàng trên ứng dụng và Shop cam kết giao hàng mới trong vòng 2 ngày kèm voucher đền bù.",
+    "difficulty": "Medium - Conflict resolution & CS process"
+  },
+  {
+    "id": 6,
+    "topic": "Họp gia đình về kế hoạch ăn Tết",
+    "dialogue": "Mẹ: Mấy đứa ơi, Tết này định khi nào về quê đây? 🧧\nAnh Hai: Con chắc tầm 27 âm mới xong việc mẹ ơi. Năm nay nhìu dự án quá.\nÚt: E thì 25 là đc nghỉ r. Mà mẹ ơi năm nay ăn Tết ở nội hay ngoại v?\nMẹ: Ba bảo năm ngoái ở nội r nên năm nay về ngoại trên Lâm Đồng.\nAnh Hai: Đi Lâm Đồng thì lạnh lắm á, mng nhớ mang áo khoác dày.\nBa: Tui định mùng 2 mình mới đi, mùng 1 vẫn ở nhà thắp nhang tổ tiên.\nÚt: Ô kê ba. Mà năm nay có gói bánh chưng k ạ? 🍵\nMẹ: Có chứ, ba m bảo đặt lá r. Tầm 26 gói là đẹp.\nAnh Hai: Thế 27 con về là có bánh ăn lun hả kkk.\nÚt: A chỉ đc cái ăn là nhanh. Để e phụ mẹ chuẩn bị nhân.\nMẹ: @Anh Hai nhớ mua ít quà biếu mấy bác bên ngoại nha con.\nAnh Hai: Vâng, con bít r. Con định mua ít sâm vs yến sào.\nBa: Mua vừa thui, mang vác nặng lắm. Tàu xe ngày Tết đông đúc.\nÚt: Mẹ ơi, năm nay cho con dắt ngy về ra mắt đc k? 👉👈\nMẹ: Gớm, cuối cùng cũng chịu dắt về à. Duyệt lun!\nBa: Phải xem mặt mũi thế nào đã nhé.\nAnh Hai: Căng vãi, chúc e may mắn nha Út kkk.\nÚt: Hì hì, tks cả nhà.",
+    "summary": "Gia đình thảo luận kế hoạch Tết: Anh Hai về ngày 27 âm, Út về ngày 25. Cả nhà thống nhất mùng 1 ở nhà, mùng 2 về quê ngoại Lâm Đồng. Mẹ và Út sẽ gói bánh chưng vào ngày 26. Anh Hai chịu trách nhiệm mua quà biếu, và Út xin phép dẫn người yêu về ra mắt dịp này.",
+    "difficulty": "Hard - Multi-event & Implicit relationships"
+  },
+  {
+    "id": 7,
+    "topic": "Rủ rê chơi game & Cà khịa",
+    "dialogue": "Nam: Ae làm ván Liên Quân k? Đang rảnh nè 🎮\nBảo: Rank j r m? T mới bị tụt xuống Kim Cương xong, cay vãi.\nNam: T đang Cao Thủ r, m gà quá k kéo đc đâu kkk.\nBảo: Đm m, tại hôm qua gặp team toàn phá game thui.\nĐạt: Có t nữa nè, t cầm Mid cho. Đảm bảo gánh team.\nNam: Đạt vô đi, Bảo thì thôi ngồi nhìn ae thể hiện đi con.\nBảo: Khinh t à? Vào check nhẹ cái trình cái coi.\nNam: Ok, tạo phòng r đó. Code: 123456.\nĐạt: Đợi t xíu, đang cập nhật tài nguyên. Mạng lag quá.\nBảo: Dùng 4G đi m, dùng wifi nhà tốn cơm.\nNam: Nhanh lẹ ae ơi, làm trận r đi ăn cơm. Đói xỉu.\nĐạt: Rùi rùi, vào r nè. Mời đi.\nNam: Bảo đâu? S thấy ngoại tuyến r?\nBảo: Mẹ t bắt đi đổ rác r, đợi 2p nữa 😭\nNam: Vãi nồi, đúng là con ngoan trò giỏi.\nĐạt: Kkk nhanh đi m.\nBảo: Xong r, vào r nè. Chiếnnnn!",
+    "summary": "Nam, Bảo và Đạt rủ nhau chơi Liên Quân. Dù ban đầu Nam cà khịa trình độ của Bảo, cả ba vẫn lập đội chơi cùng nhau. Sau một vài sự cố về mạng và việc Bảo phải đi đổ rác, nhóm đã bắt đầu trận đấu.",
+    "difficulty": "Easy - Casual slang & Gaming context"
+  },
+  {
+    "id": 8,
+    "topic": "Tư vấn chọn mua Laptop sinh viên",
+    "dialogue": "Hùng: Mng ơi, tầm 20tr có con lap nào ngon cho dân Design k? 💻\nMinh: Tầm đó thì ngắm mấy con Mac cũ hoặc Legion 5 đi.\nLan: Mac dùng đồ họa thì chuẩn r nhưng sợ hơi đuối nếu render video.\nHùng: T chủ yếu dùng Photoshop vs AI thui, thỉnh thoảng mới edit clip ngắn.\nMinh: Thế thì làm con Gigabyte G5 đi, đang sale còn 18tr đó.\nHùng: Con đó màn hình s m? Có chuẩn màu k?\nMinh: Màn 144Hz, độ bao phủ màu tầm 72% NTSC, cũng ổn trong tầm giá.\nLan: T thấy thêm tí tiền mua Asus Vivobook OLED đi, màn đẹp xuất sắc lun.\nHùng: Vivobook có bền k bà? T nghe bảo hay bị lỗi vặt.\nLan: T dùng 2 năm r vẫn ngon mà, quan trọng là giữ gìn thôi.\nMinh: Hoặc m check bên Laptop88 xem, có mấy con Dell Precision cũ trâu bò lắm.\nHùng: Thôi t thích máy mới cho yên tâm. Bảo hành cho dễ.\nMinh: Vậy chốt Asus hoặc Gigabyte đi. Qua FPT Shop mà trải nghiệm thử.\nHùng: Ok, chắc t7 này t đi xem máy. Tks 2 m nhé.\nLan: Chúc m tìm đc máy ưng ý nha.",
+    "summary": "Hùng nhờ Minh và Lan tư vấn mua laptop khoảng 20 triệu cho việc thiết kế đồ họa. Sau khi cân nhắc giữa MacBook cũ, Gigabyte G5 và Asus Vivobook OLED, Hùng quyết định sẽ đi xem trực tiếp tại cửa hàng vào thứ Bảy để chọn mua máy mới thay vì máy cũ.",
+    "difficulty": "Medium - Product comparison & Reasoning"
+  },
+  {
+    "id": 9,
+    "topic": "Đặt đồ ăn trưa văn phòng",
+    "dialogue": "Trâm: Trưa nay ăn j mng ơi? 🍜\nSơn: Cơm gà Hải Nam k? Đang có code giảm 50k trên ShopeeFood nè.\nHuyền: T mới ăn hôm qua r, ngán lắm. Ăn bún đậu mắm tôm đi.\nTrâm: Bún đậu thì tí đi họp mồm thối lắm m ơi kkk.\nSơn: Thế ăn healthy tí đi, salad nha?\nHuyền: Thôi, ăn salad t đói k làm việc đc đâu.\nTrâm: Chốt lại là ăn Cơm Tấm đi. Chỗ đầu ngõ mình mới mở ấy.\nSơn: Ok t duyệt. T ăn cơm sườn bì chả, thêm trứng ốp la.\nHuyền: T cơm sườn non thôi, k ăn hành nha.\nTrâm: T thì sườn chả. Để t đặt lun.\nSơn: Có ai uống trà sữa k đặt cùng lun cho đỡ ship?\nTrâm: Thôi đang giảm cân m ơi.\nHuyền: T 1 trà chanh giã tay ít đường nha.\nTrâm: Ok, vậy 3 suất cơm + 1 trà chanh. Đợi tầm 20p máy báo ship tới.\nSơn: Nhất trí. Tí t ck nhé.",
+    "summary": "Nhóm đồng nghiệp thảo luận và chốt đặt cơm tấm cho bữa trưa. Sơn gọi cơm sườn bì chả thêm trứng, Huyền gọi cơm sườn non không hành, và Trâm gọi cơm sườn chả. Huyền cũng đặt thêm một trà chanh giã tay. Trâm là người đặt đơn trên ứng dụng.",
+    "difficulty": "Medium - Specific order details"
+  },
+  {
+    "id": 10,
+    "topic": "Trao đổi về việc thuê phòng trọ",
+    "dialogue": "An: Alo m, còn phòng trọ k m? T đang cần chuyển gấp.\nĐức: Còn 1 phòng tầng 3 nè, tầm 25m2, có ban công.\nAn: Giá rổ s ông? Có khép kín k?\nĐức: 3tr5/tháng, điện 4k, nước 30k/khối. Khép kín, có điều hòa nóng lạnh đủ cả.\nAn: Có chỗ để xe k? T có 2 cái xe máy lận.\nĐức: Tầng 1 để xe free nha, có camera an ninh nên yên tâm.\nAn: Có chung chủ k m? T hay đi làm về muộn.\nĐức: K chung chủ, ra vào khóa vân tay nên thoải mái h giấc.\nAn: Ngon v. Mà đóng tiền s m? Cọc mấy tháng?\nĐức: Cọc 1 tháng đóng 1 tháng thui. Chủ nhà cũng dễ tính.\nAn: Thế chiều nay t qua xem phòng đc k?\nĐức: Tầm 6h t đi làm về r t dẫn m xem.\nAn: Ok chốt 6h nhá. Địa chỉ cũ đúng k?\nĐức: Ừ, vẫn chỗ ngõ 123 Cầu Giấy á.\nAn: Ok tks m.",
+    "summary": "An hỏi thuê phòng trọ của Đức. Phòng rộng 25m2, giá 3.5 triệu/tháng, đầy đủ tiện nghi, không chung chủ và có chỗ để xe miễn phí. An và Đức hẹn gặp nhau lúc 18:00 chiều nay tại Cầu Giấy để xem phòng.",
+    "difficulty": "Medium - Fact extraction (Price, Amenities)"
+  },
+  {
+    "id": 11,
+    "topic": "Nhắc nhở nộp quỹ lớp & Cãi vã nhẹ",
+    "dialogue": "Lớp trưởng: Mng ơi nộp quỹ lớp kì 2 đi chứ, hết hạn 1 tuần r 🚩\nTuấn: T nộp r mà, check lại xem.\nLớp trưởng: M nộp cho ai? T chưa thấy trong bank.\nTuấn: T đưa tiền mặt cho bà Linh thủ quỹ hôm t6 tuần trc á.\nLinh (Thủ quỹ): Ơ Tuấn ơi, m đưa t lúc nào? T k nhớ.\nTuấn: Vãi, lúc m đang ăn bánh mì ở cổng trường ấy.\nLinh (Thủ quỹ): Chết r, t lú quá. Để check lại túi tiền... À đây r, thấy r sry m nha.\nLớp trưởng: Còn mấy ông này nữa: @Bảo @Duy @Quân. Nộp lẹ đi để còn đóng tiền photo tài liệu.\nBảo: Mai t nộp nhé, h đang cháy túi r.\nDuy: T vừa ck r đó, lớp trưởng check đi.\nLớp trưởng: Duy ok r. Còn Bảo vs Quân nha.\nQuân: T k đi học nhìu có đc giảm k? Kkk.\nLớp trưởng: Giảm cái đầu m, nộp đủ 200k k nói nhìu.\nQuân: Ok ok, tối t ck.",
+    "summary": "Lớp trưởng đôn đốc việc nộp quỹ lớp kì 2 (200k/người). Sau khi giải quyết nhầm lẫn về số tiền của Tuấn, lớp trưởng xác nhận Duy đã nộp, còn Bảo và Quân hứa sẽ hoàn thành trong thời gian sớm nhất.",
+    "difficulty": "Medium - Resolution of misunderstanding"
+  },
+  {
+    "id": 12,
+    "topic": "Kế hoạch đi tập Gym chung",
+    "dialogue": "Cường: Mai đi tập lại k ae? Nghỉ cả tuần r người nát quá.\nKiên: Mai mấy h? T bận làm bù tới 6h tối.\nCường: 6h30 có mặt ở phòng tập đi. Làm tí ngực vs tay sau.\nKiên: Ok. Mà m có dùng whey k cho t thử 1 muỗng.\nCường: Có, t mới mua hũ ISO 100 vị socola, uống ngon lắm.\nHùng: Cho t ké 1 chân với. Dạo này bụng to quá r 😭\nCường: M thì phải tập Cardio nhìu vào Hùng ơi, đừng có mà lười.\nHùng: Biết r, mai t chạy bộ 30p trc khi tập tạ.\nKiên: Mng nhớ mang giày tập theo nhé, phòng tập mới cấm đi chân đất r.\nCường: Ơ s v?\nKiên: Bảo là để giữ vệ sinh chung vs tránh chấn thương.\nCường: Ok cũng hợp lý. Thế mai 6h30 nhé mng.\nHùng: Gật đầu. Quyết tâm vcl!",
+    "summary": "Cường, Kiên và Hùng hẹn nhau đi tập gym lại vào 18:30 ngày mai. Nhóm dự định tập ngực và tay sau, riêng Hùng sẽ tập thêm cardio. Kiên nhắc nhở mọi người mang giày tập theo quy định mới của phòng gym.",
+    "difficulty": "Easy - Action planning"
+  },
+  {
+    "id": 13,
+    "topic": "Hỏi thăm sức khỏe & Thuốc men",
+    "dialogue": "Mai: @Lan ơi bà đỡ ốm chưa? Thấy hqua nghỉ học.\nLan: T vẫn hơi sốt bà ạ, đầu đau như búa bổ 🤒\nMai: Đi khám chưa? Sợ bị sốt xuất huyết đang dịch á.\nLan: T test nhanh ở nhà r, k phải. Chắc do cảm cúm thôi.\nMai: Có cần t mua cháo hay thuốc j mang qua cho k?\nLan: Phiền bà quá, mà nếu tiện mua hộ t vỉ Efferalgan vs ít cam nhé.\nMai: Okie, tầm 5h chiều t đi học về t ghé qua.\nLan: Cảm ơn bà nhìu nhé. May có bà.\nMai: À nhớ uống nhìu nước ấm, đừng nằm điều hòa lạnh quá.\nLan: Ok bà, t pít r.\nMai: Nghỉ ngơi đi, tí t qua t gọi.",
+    "summary": "Lan bị sốt và đau đầu nên phải nghỉ học. Mai hỏi thăm và đề nghị giúp đỡ. Lan nhờ Mai mua hộ thuốc Efferalgan và cam. Mai hẹn sẽ mang qua nhà Lan vào khoảng 17:00 sau khi đi học về.",
+    "difficulty": "Easy - Support & Appointment"
+  },
+  {
+    "id": 14,
+    "topic": "Bàn về phim mới ra rạp (Spoiler)",
+    "dialogue": "Đức: Vừa xem phim 'Đất Rừng Phương Nam' về mng ơi. Hay vãi!\nTú: Thật k? T thấy trên mạng review chia phe dữ lắm.\nĐức: Quan trọng là cảm nhận cá nhân thôi m. Hình ảnh đẹp, âm nhạc sởn gai ốc.\nNgọc: T lại thấy k hay bằng bản truyền hình ngày xưa.\nĐức: Thì bản điện ảnh phải khác chứ bà. Nhân vật bác Ba Phi của Trấn Thành cũng ổn mà.\nTú: Có đoạn nào cảm động k m? T đang định dẫn ngy đi xem.\nĐức: Có đoạn cuối m ơi, khóc hết nước mắt lun.\nNgọc: T thấy hơi kịch quá. Mà m xem ở rạp nào thế?\nĐức: T xem ở CGV Bà Triệu, rạp vắng nên ngồi thoải mái.\nTú: Vé bao nhiu m?\nĐức: T mua vé combo 2 người + bắp nước tầm 300k.\nNgọc: Giá đó cũng ok. Chắc t sẽ đi xem để tự đánh giá.\nĐức: Đi đi, đáng đồng tiền bát gạo m ạ.",
+    "summary": "Đức chia sẻ trải nghiệm tích cực sau khi xem phim 'Đất Rừng Phương Nam' tại CGV Bà Triệu. Trong khi Ngọc so sánh với bản truyền hình và cảm thấy không ấn tượng, Tú quyết định sẽ đưa người yêu đi xem sau khi nghe Đức review.",
+    "difficulty": "Medium - Sentiment & Opinion"
+  },
+  {
+    "id": 15,
+    "topic": "Phân công chuẩn bị thuyết trình",
+    "dialogue": "Nhóm trưởng: Alo, nhóm mình còn 3 ngày nữa thuyết trình môn Marketing r mng.\nLinh: T làm xong slide thô r nè, ai chỉnh lại cho đẹp hộ t với.\nKhang: Để t lo phần Design slide cho, t mới học dùng Canva xịn lắm.\nNhóm trưởng: Ok Khang. Còn phần thuyết trình thì ai nói chính?\nLinh: T sợ đứng trc đám đông lắm, @Hương nói đi, giọng Hương hay.\nHương: Thôi t cũng run lắm. Hay nhóm trưởng nói đi.\nNhóm trưởng: T sẽ nói phần mở đầu vs kết luận. Còn nội dung chính Hương vs Linh chia nhau nhé.\nKhang: T sẽ hỗ trợ bấm máy vs chuẩn bị mini game cho lớp.\nNhóm trưởng: Ok, vậy chốt thế. Tối mai mng gửi t script để t tổng hợp.\nHương: Ok trưởng nhóm.\nLinh: Nhất trí.",
+    "summary": "Nhóm thống nhất kế hoạch thuyết trình Marketing: Khang thiết kế slide, Nhóm trưởng nói phần mở và kết, Hương và Linh phụ trách nội dung chính. Khang cũng lo phần kỹ thuật và trò chơi. Mọi người phải gửi kịch bản cho Nhóm trưởng vào tối mai.",
+    "difficulty": "Medium - Role assignment"
+  },
+  {
+    "id": 16,
+    "topic": "Than vãn về lương thưởng & Drama công ty",
+    "dialogue": "Linh: Ae nhận lương chưa? T vừa ting ting xong mà muốn khóc vãi 😭\nTuấn: T cũng thế, s tháng này trừ nhìu v nhỉ? Quỹ j mà tận 500k.\nHòa: Chắc trừ tiền đi muộn vs k đeo thẻ r. Sếp dạo này gắt lắm.\nLinh: Vãi, t đi muộn có 2 buổi mà trừ tận 200k á? Cắt cổ à.\nTuấn: T nghe đồn cty sắp cắt giảm nhân sự nữa đó mng.\nHòa: Thật k? Hèn j thấy mấy bà bên HR mặt hình sự vcl.\nLinh: Toang thật r. T còn đang định xin tăng lương đây.\nTuấn: Tầm này giữ đc việc là may r bà ơi, tăng j tầm này.\nHòa: Mà mng bít tin bà Lan trưởng phòng sắp nghỉ chưa?\nLinh: Hả? Tin chuẩn k m? Bà đó trụ cột mà nghỉ thì ai gánh team?\nTuấn: Nghe bảo sang đối thủ làm giám đốc r. Thu nhập gấp đôi.\nHòa: Đúng là người đi trà sữa, người ở lại ăn cám kkk.\nLinh: Thôi, lo làm đi kẻo sếp thấy lại ăn biên bản h.\nTuấn: Ok, làm nốt task r về. Chán chả buồn nói.",
+    "summary": "Linh, Tuấn và Hòa than vãn về việc bị trừ lương tháng này do đi muộn và vi phạm quy định. Nhóm cũng bàn tán về tin đồn công ty cắt giảm nhân sự và việc trưởng phòng Lan sắp chuyển sang công ty đối thủ làm việc.",
+    "difficulty": "Hard - Implicit information & Sentiment"
+  },
+  {
+    "id": 17,
+    "topic": "Hội chị em tư vấn chia tay người yêu",
+    "dialogue": "Mai: Mng ơi, t quyết định ctay thèng Huy r 💔\nLan: Hả? S v? Thấy hôm qua vẫn đi ăn kem mà?\nNgọc: Lại chuyện con nhỏ trà xanh kia đúng k?\nMai: Ừ, t bắt đc tin nhắn nó thả thính con đó. Xong nó bảo chỉ là bạn xã giao.\nLan: Bạn xã giao j mà 2h sáng còn nhắn tin 'ngủ ngon bế' 🤮\nNgọc: Thôi bỏ đi m ơi. Loại đó k đáng để m khóc đâu.\nMai: Nma t vẫn còn thương nó quá. 2 năm r chứ ít j.\nLan: Thương j cái loại lăng nhăng đó. M xem lại bản thân đi, xinh đẹp giỏi giang thiếu j người theo.\nNgọc: Đúng r, tối nay đi quẩy đi cho quên sầu. T bao.\nMai: Thôi t k có tâm trạng đâu.\nLan: K đi k phải bạn t. 8h t qua đón. Cấm từ chối.\nMai: ... Ok, để t lên đồ. Cho nó pít bà đây k có nó vẫn sống tốt.\nNgọc: Gút chóp bà già!",
+    "summary": "Mai quyết định chia tay Huy vì phát hiện anh nhắn tin thân mật với cô gái khác. Dù còn luyến tiếc mối tình 2 năm, Mai được Lan và Ngọc an ủi, khuyên nhủ và chốt lịch đi chơi vào 20:00 tối nay để giải khuây.",
+    "difficulty": "Medium - Emotional context & Slang"
+  },
+  {
+    "id": 18,
+    "topic": "Lập kế hoạch tổ chức sinh nhật bất ngờ",
+    "dialogue": "Nam: Sắp tới sn Nhật r, ae làm j cho nó bất ngờ tí đi 🎂\nĐạt: Làm cái tiệc nướng ở sân thượng nhà t đi. T có loa kẹo kéo nè.\nHoàng: Hay đấy. Mà phải lừa nó đi đâu đó trc r mới dắt về.\nNam: Để t bảo nó là t thất tình, rủ nó đi nhậu. Xong dắt qua nhà Đạt.\nĐạt: Ok, t sẽ chuẩn bị đồ ăn vs trang trí. Mng góp mỗi người 200k nhé.\nHoàng: Ok m. Để t mua bánh kem vs pháo phụt.\nNam: Nhớ dặn con Lan đừng có nói lộ nhé, mồm nó nhanh hơn não đấy.\nĐạt: T dặn r. Nó bảo nó lo phần nước uống.\nHoàng: Tầm 7h tối t7 tuần sau nhé mng.\nNam: Ok chốt. Để t tạo nhóm riêng k có thằng Nhật vô.\nĐạt: Done r đó. Ae vào nhóm mới bàn tiếp nhé.",
+    "summary": "Nhóm bạn lên kế hoạch tổ chức sinh nhật bất ngờ cho Nhật vào 19:00 tối thứ Bảy tuần sau tại nhà Đạt. Nam sẽ lừa Nhật đến, trong khi Đạt chuẩn bị đồ ăn và Hoàng mua bánh kem. Chi phí dự kiến là 200k/người.",
+    "difficulty": "Easy - Task delegation"
+  },
+  {
+    "id": 19,
+    "topic": "Tranh cãi về tiền quỹ nhóm đi du lịch",
+    "dialogue": "Kế toán nhóm: Mng ơi xem lại bảng kê tiền đi Nha Trang dùm t cái 📑\nThành: S t thấy t đóng nhìu hơn thèng Quân 500k v?\nKế toán nhóm: À, do m đặt phòng đơn nên phụ thu thêm đó.\nQuân: T ở phòng 4 người nên rẻ hơn đúng r m ơi.\nThành: Ơ nhưng lúc đầu bảo chia đều mà?\nKế toán nhóm: Chia đều tiền xe vs ăn thui, còn phòng thì ai ở s tính v chứ.\nThành: Vãi, s k nói trc từ đầu. Biết thế t ở chung cho r.\nQuân: Thôi bớt kêu ca đi ông thần. M hưởng thụ nhất còn j.\nKế toán nhóm: Còn tiền vé Vinpearl mng chuyển nốt cho t để t đặt vé đoàn cho rẻ nhé.\nThành: Bao nhiu m?\nKế toán nhóm: 800k/người nha.\nQuân: Đã bank r đó. Check nha.\nThành: Tí t ck nốt. Mà lần sau có j phát sinh phải báo sớm nhé.\nKế toán nhóm: Ok sry ae, tại t cũng bận quá.",
+    "summary": "Thành thắc mắc về việc phải đóng thêm 500k tiền phòng do ở phòng đơn trong chuyến đi Nha Trang. Sau khi Kế toán giải thích, Thành chấp nhận và chuẩn bị chuyển thêm 800k tiền vé Vinpearl như những người khác.",
+    "difficulty": "Medium - Conflict resolution & Logical mapping"
+  },
+  {
+    "id": 20,
+    "topic": "Deal lương và Job Freelance (Thiết kế Logo)",
+    "dialogue": "Khách: Chào b, mình thấy portfolio của b rất đẹp. B có nhận làm logo k?\nDesigner: Dạ mình có ạ. B muốn làm cho lĩnh vực j thế?\nKhách: Mình làm về quán cafe decor kiểu vintage. Tên quán là 'Hồi Ức'.\nDesigner: Ok b. Gói cơ bản bên mình là 2tr gồm 3 mẫu phác thảo, chỉnh sửa 3 lần.\nKhách: Hơi cao b nhỉ? Mình thấy mấy bên khác lấy có 500k thui.\nDesigner: Dạ tiền nào của nấy b ơi. Mình vẽ tay hoàn toàn chứ k dùng template.\nKhách: Thế b có giảm đc tí nào k? Mình mới khởi nghiệp nên kinh phí hơi hẹp.\nDesigner: Nếu b chốt trong hnay mình bớt b 200k làm quen nhé. Còn 1tr8.\nKhách: Ok b. Bao lâu thì có bản demo đầu tiên?\nDesigner: Tầm 3 ngày sau khi b chuyển cọc 50% ạ.\nKhách: Ok, cho mình stk. Mình ck cọc lun.\nDesigner: Dạ stk: 123456789 - VCB - Nguyen Van A ạ.\nKhách: Đã ck 900k r b nhé. Check giúp mình.\nDesigner: Dạ đã nhận ạ. Tks b nhìu!",
+    "summary": "Một khách hàng thuê Designer thiết kế logo cho quán cafe 'Hồi Ức' với giá 1.8 triệu đồng. Khách hàng đã chuyển khoản đặt cọc 50% (900k) và Designer hẹn sẽ gửi bản demo sau 3 ngày.",
+    "difficulty": "Medium - Transaction details"
+  },
+  {
+    "id": 21,
+    "topic": "Hỏi kinh nghiệm đi xin Visa du lịch",
+    "dialogue": "Vy: Có ai vừa làm visa Hàn Quốc k cho t xin kinh nghiệm vs 🇰🇷\nAn: T mới làm tháng trc nè. M làm tự túc hay qua dịch vụ?\nVy: T định làm tự túc cho rẻ. Hồ sơ cần j m nhở?\nAn: Cần chứng minh tài chính (sổ tiết kiệm tầm 100tr), hợp đồng lao động vs lịch trình chi tiết.\nVy: Sổ t mới lập đc 1 tháng có đc k?\nAn: Thường họ yêu cầu gửi trc 3 tháng m ơi. Nếu k thì m phải có bảng lương cao tí bù vào.\nVy: Căng nhở. T sợ bị đánh trượt thì mất tiền phí.\nAn: Nếu k tự tin thì thuê dịch vụ họ lo cho cái bảo lãnh, tầm 3-4tr thôi cho chắc.\nVy: M làm chỗ nào chỉ t vs.\nAn: T làm bên Global Travel á. Để t gửi sđt cho.\nVy: Ok tks m. À mà ảnh thẻ chụp nền trắng đúng k?\nAn: Ừ, khổ 3.5x4.5 nhé. Đừng có photoshop quá đà k họ k nhận ra đâu kkk.\nVy: Biết r. Tks m nhìu nha.",
+    "summary": "Vy hỏi An kinh nghiệm xin visa du lịch Hàn Quốc tự túc. An tư vấn về các giấy tờ cần thiết như sổ tiết kiệm, hợp đồng lao động và lưu ý về thời gian lập sổ. Cuối cùng Vy quyết định xin thông tin bên dịch vụ để đảm bảo tỷ lệ đậu cao hơn.",
+    "difficulty": "Medium - Procedure extraction"
+  },
+  {
+    "id": 22,
+    "topic": "Mua chung tài khoản Netflix & Spotify",
+    "dialogue": "Lâm: Có ai còn slot Netflix k cho t ké với 📺\nPhúc: T còn 1 slot nè, 65k/tháng. Đóng theo quý nhé.\nLâm: Ok m. Có bị giới hạn thiết bị k?\nPhúc: 1 profile riêng cho m, t lập pass cho lun. K xem chung là đc.\nLâm: Gút chóp. Thế còn Spotify Family có ai làm k?\nDương: T đang gom nè, còn 2 slot. 30k/tháng thôi.\nLâm: Cho t 1 slot lun. Tổng là 95k đúng k?\nPhúc: Netflix của t là 195k 3 tháng nhé Lâm.\nLâm: Ok. Thế t ck cho Phúc 195k, ck cho Dương 90k (3 tháng Spotify) lun nha.\nDương: Ok Lâm. Để t add mail m vào family.\nLâm: Check bank mng ơi. T vừa ck xong r đó.\nPhúc: Đã nhận. T gửi account qua inbox nhé.\nDương: Nhận đc r m. Check mail để accept nhé.",
+    "summary": "Lâm đăng ký mua chung tài khoản Netflix từ Phúc (195k/3 tháng) và Spotify từ Dương (90k/3 tháng). Lâm đã hoàn tất chuyển khoản cho cả hai và đang đợi nhận tài khoản và thư mời gia nhập nhóm.",
+    "difficulty": "Medium - Financial calculation & Service mapping"
+  },
+  {
+    "id": 23,
+    "topic": "Hội chơi mèo tư vấn chữa bệnh cho thú cưng",
+    "dialogue": "Chủ mèo: Mng ơi cứu e, mèo nhà e tự nhiên bỏ ăn xong nôn ra dịch vàng 😿\nMember 1: Coi chừng bị giảm bạch cầu đó b. Mang đi bsi gấp đi.\nChủ mèo: E đang ở quê, bsi thú y xa quá. Có cách nào sơ cứu k ạ?\nMember 2: Đừng tự ý cho uống thuốc người nhé, chết mèo đó. Thử cho uống tí nước oresol xem có đỡ mất nước k.\nMember 1: Nôn nhìu k b? Nếu có sốt nữa thì 90% là dính virus r.\nChủ mèo: Dạ người nó hơi nóng. E lo quá.\nMember 2: B ở đâu? Để m xem có phòng khám nào gần đó k.\nChủ mèo: E ở huyện Chương Mỹ ạ.\nMember 1: Ở đó có phòng khám bsi Hùng gần chợ đó b. Chạy qua đó tầm 15p thôi.\nChủ mèo: Dạ e cảm ơn mng. E bế nó đi lun đây.\nMember 2: Chúc bé mau khỏe nhé.",
+    "summary": "Một chủ mèo lên nhóm hỏi cách xử lý khi mèo có triệu chứng bỏ ăn, nôn dịch vàng và sốt. Sau khi được các thành viên cảnh báo về bệnh giảm bạch cầu và tư vấn địa chỉ phòng khám bác sĩ Hùng ở Chương Mỹ, người chủ đã bế mèo đi cấp cứu ngay lập tức.",
+    "difficulty": "Medium - Urgent situation & Advice"
+  },
+  {
+    "id": 24,
+    "topic": "Hẹn hò đi xem ca nhạc (Live Concert)",
+    "dialogue": "Linh: Ae ơi, tháng sau có concert của Hà Anh Tuấn ở Đà Lạt kìa 🎤\nThảo: Ôi t mê lắm nma vé chắc khó săn lắm m ơi.\nLinh: T có người quen bên BTC, bảo là sẽ có suất ưu tiên cho mình.\nThảo: Thật á? Giá vé tầm nhiu m? T chỉ mua đc hạng tầm 2tr đổ lại thôi.\nLinh: Hạng thương gia thì đắt chứ hạng phổ thông tầm 1tr5 thôi m.\nHải: Cho t đi ké với. T làm lái xe cho 2 bà lun kkk.\nLinh: Ok Hải. Thế t chốt 3 vé nhé. Để t hỏi xem khi nào mở bán.\nThảo: M check sớm hộ t cái, để t còn xin nghỉ phép vs đặt phòng k hết chỗ.\nLinh: Đà Lạt tầm đó đông lắm, đặt phòng trc cả tháng mới có chỗ đẹp.\nHải: Để t lo vụ xe cộ vs khách sạn cho. T có ông anh làm homestay trên đó.\nLinh: Ngon. Chốt kèo nhé ae!",
+    "summary": "Linh, Thảo và Hải lên kế hoạch đi xem concert Hà Anh Tuấn tại Đà Lạt vào tháng sau. Linh sẽ nhờ người quen mua 3 vé hạng phổ thông, còn Hải chịu trách nhiệm lo liệu phương tiện di chuyển và đặt homestay.",
+    "difficulty": "Easy - Planning & Collaboration"
+  },
+  {
+    "id": 25,
+    "topic": "Tìm đồ thất lạc (Ví tiền)",
+    "dialogue": "Hùng: Mng ơi, có ai thấy cái ví màu nâu của t ở đâu k? 😭\nMinh: Sáng nay thấy m để ở bàn máy tính mà?\nHùng: T tìm khắp r k thấy. Chắc rơi lúc đi ăn trưa r.\nLan: Lúc trưa ăn ở quán bún chả đúng k? Thử quay lại đó hỏi xem.\nHùng: T vừa qua hỏi r, chủ quán bảo k thấy ai nhặt đc.\nMinh: Trong ví có nhìu tiền k m? Quan trọng là giấy tờ á.\nHùng: Có tầm 1tr vs CCCD, bằng lái xe, thẻ ngân hàng. Mất công làm lại mệt vcl.\nLan: Thử đăng lên mấy group 'Tôi là dân Cầu Giấy' xem m.\nHùng: Ừ để t thử. Mà m có nhớ t có rút ví ra trả tiền k nhỉ?\nLan: Có chứ, m trả tiền cho cả hội mà.\nHùng: À... Đợi xíu... T thấy r mng ơi!\nMinh: Ở đâu v m?\nHùng: T đút trong túi áo khoác mà quên mất. Nãy cứ tìm trong túi quần kkk.\nLan: Vãi m, làm ae lo sốt vó. Đấm cho phát h.",
+    "summary": "Hùng hốt hoảng vì tưởng mất ví tiền chứa giấy tờ quan trọng và 1 triệu đồng sau khi ăn trưa. Sau một hồi nhờ bạn bè tìm kiếm và định đăng tin lên mạng, Hùng phát hiện ví vẫn nằm trong túi áo khoác của mình.",
+    "difficulty": "Medium - Narrative arc & Twist"
+  },
+  {
+    "id": 26,
+    "topic": "Bàn luận về đám cưới người yêu cũ",
+    "dialogue": "Trang: Mng bít j chưa? Thèng người yêu cũ t tháng sau cưới r 👰\nPhương: Cái j? Cái thèng bảo 'anh chưa muốn kết hôn vì muốn lo cho sự nghiệp' á?\nTrang: Chính nó m ơi. Mà con kia mới yêu có 3 tháng đã cưới r.\nThanh: Đúng là đúng người sai thời điểm m nhở kkk.\nTrang: Nó còn gửi thiệp cho t nữa mới vãi chứ. Có nên đi k mng?\nPhương: Đi chứ, đi để cho nó thấy m vẫn xinh đẹp rạng ngời. Thuê bộ váy thật lộng lẫy vào.\nThanh: Theo t thì k nên đi. Đi chỉ tổ làm mình buồn thêm chứ báu bở j.\nTrang: T cũng đang phân vân. Đi thì phải mừng phong bì, mà t thì đang hết tiền.\nPhương: Thôi ở nhà đi m, tiền đó đi ăn lẩu vs bọn t cho sướng.\nTrang: Ừ chắc t gửi tiền mừng thôi chứ k đi đâu. Nhìn mặt nó t lại muốn hắt nước vào mặt.\nThanh: Chuẩn, vote ở nhà.",
+    "summary": "Trang nhận được thiệp cưới từ người yêu cũ - người từng từ chối kết hôn với cô để lo sự nghiệp. Sau khi tham khảo ý kiến của Phương và Thanh, Trang quyết định sẽ không đi dự mà chỉ gửi tiền mừng để tránh lãng phí thời gian và tiền bạc.",
+    "difficulty": "Medium - Sentiment & Decision making"
+  },
+  {
+    "id": 27,
+    "topic": "Hội săn vé concert BlackPink (Camp vé)",
+    "dialogue": "Chi: Ae ơi, sắp mở bán vé BP r. Sẵn sàng chưa? 🖤💗\nĐạt: T chuẩn bị 3 cái laptop vs 2 cái điện thoại r. Hy vọng k bị sập web.\nLinh: T nghe bảo phải dùng mạng dây mới nhanh m ơi. Dùng wifi dễ tạch lắm.\nChi: Mng định săn khu nào? T định vào khu VIP cho gần thần tượng.\nĐạt: VIP đắt lắm, tận 10 củ lận. T chỉ dám hóng khu CAT 2 thôi.\nLinh: T thì khu nào cũng đc, miễn là có vé vào sân m ơi. Sợ cháy vé trong 1p á.\nChi: Nghe bảo có mấy nhóm nhận camp vé hộ, phí tầm 1-2tr. Có nên thuê k?\nĐạt: Thôi, tự săn cho nó ý nghĩa m ơi. Vs cả đưa acc cho họ t cũng k yên tâm.\nLinh: Đúng r, lỡ họ lừa thì mất cả chì lẫn chài.\nChi: Ok, thế đúng 12h trưa mai ae mình tập trung ở quán net gần trường nhé.\nĐạt: Chốt kèo. Net đó mạng mạnh lắm.",
+    "summary": "Chi, Đạt và Linh chuẩn bị kỹ lưỡng để săn vé concert BlackPink. Nhóm quyết định tự săn tại quán net vào 12:00 trưa mai để đảm bảo tốc độ mạng thay vì thuê dịch vụ camp vé bên ngoài vì sợ bị lừa.",
+    "difficulty": "Medium - Specific goal & Risk assessment"
+  },
+  {
+    "id": 28,
+    "topic": "Hướng dẫn bố mẹ dùng Facebook & Zalo",
+    "dialogue": "Con: Mẹ ơi, con mới lập cho mẹ cái nick FB r đó. Mẹ vào đổi mật khẩu đi.\nMẹ: Mật khẩu đổi ở đâu con? Mẹ bấm vào cái hình bánh răng đúng k?\nCon: Dạ đúng r mẹ. Mẹ chọn 'Cài đặt & Quyền riêng tư' nha.\nMẹ: Sao nó cứ hiện mấy cái quảng cáo đồ gia dụng thế con? Tắt đi s?\nCon: Cái đó là quảng cáo tự động mẹ ạ, mẹ cứ lướt qua là đc.\nMẹ: Thế còn Zalo, s mẹ k gọi thấy hình cho dì Sáu đc nhỉ?\nCon: Mẹ phải bật wifi hoặc 4G lên đã. Mẹ đang tắt mạng kìa.\nMẹ: À hèn j. Thế mẹ muốn gửi ảnh cho dì thì bấm vào cái kẹp giấy đúng k?\nCon: Dạ đúng r mẹ. Mẹ chọn ảnh trong máy r nhấn gửi là xong.\nMẹ: Ok con, mẹ làm đc r. Công nghệ h phức tạp quá nhở.\nCon: Mẹ dùng vài lần là quen thôi mà. Có j mẹ cứ gọi con.",
+    "summary": "Người con hướng dẫn mẹ cách sử dụng các tính năng cơ bản trên Facebook như đổi mật khẩu và cách xử lý quảng cáo. Đồng thời, con cũng chỉ cho mẹ cách bật mạng và gửi ảnh qua Zalo để mẹ có thể liên lạc với dì Sáu.",
+    "difficulty": "Easy - Instructional/Help"
+  },
+  {
+    "id": 29,
+    "topic": "Trao đổi sau khi va chạm giao thông",
+    "dialogue": "A: Alo, t vừa bị quẹt xe ở ngã tư Sở m ơi. Cay thế!\nB: S v? Có sao k m? Người ngợm có trầy xước j k?\nA: T k sao, nma cái xe máy mới mua bị vỡ mất cái gương vs xước hết yếm r.\nB: Thèng kia có đền k? Hay nó bỏ chạy r?\nA: Nó là grab, cũng nghèo nên t cũng k nỡ bắt đền nhìu. Nó đưa t 200k r xin lỗi rối rít.\nB: 200k thì đủ j sửa m. Riêng cái gương zin đã hơn trăm r.\nA: Thôi thì của đi thay người m ạ. Nó cũng bảo do nó phanh gấp nên mới quẹt vào t.\nB: M hiền quá. Lần sau đi đứng cẩn thận vào, chỗ đó đông lắm.\nA: Ừ t bít r. H đang dắt xe đi tiệm sửa đây.\nB: Có cần t qua chở về k?\nA: Thôi t tự lo đc. Tks m nhé.",
+    "summary": "A bị va chạm giao thông tại ngã tư Sở khiến xe máy bị hư hỏng nhẹ. Dù đối phương chỉ đền 200k, A vẫn chấp nhận bỏ qua vì hoàn cảnh người đó khó khăn. B hỏi thăm và khuyên A nên cẩn thận hơn.",
+    "difficulty": "Medium - Incident report & Empathy"
+  },
+  {
+    "id": 30,
+    "topic": "Designer 'đại chiến' khách hàng về sửa File",
+    "dialogue": "Designer: Chị ơi, e đã sửa xong file theo yêu cầu lần thứ 5 r ạ. Chị check giúp e.\nKhách: E ơi, chị thấy cái màu này nó vẫn cứ 'sao sao' ấy. Cho nó 'tươi' hơn xíu nữa đc k?\nDesigner: Dạ tươi là tươi s ạ? E đã tăng độ bão hòa lên mức tối đa r đó chị.\nKhách: Chị cũng k bít tả s, nma nhìn nó phải 'sang' cơ. E đổi font chữ khác xem.\nDesigner: Chị ơi, lúc đầu mình chốt font này r mà. Sửa nhìu quá e k kịp deadline đâu ạ.\nKhách: Chị là khách hàng mà e nói chuyện lạ thế? Chị trả tiền để e làm hài lòng chị mà.\nDesigner: Dạ tiền e nhận của chị là gói sửa 3 lần, e đã sửa đến lần 5 mà k tính thêm phí r ạ.\nKhách: Thôi đc r, sửa nốt lần này đi chị k sửa nữa đâu. Cho cái logo to lên tí nhé.\nDesigner: Dạ e sẽ sửa lần cuối. Nếu chị vẫn muốn đổi tiếp thì e xin phép tính thêm phí phát sinh ạ.\nKhách: Ok, làm lẹ cho chị nhé.",
+    "summary": "Cuộc tranh luận giữa Designer và khách hàng về việc sửa đổi file thiết kế lần thứ 5. Khách hàng yêu cầu các tiêu chí trừu tượng như 'tươi' và 'sang', trong khi Designer nhắc nhở về giới hạn số lần sửa đổi và phí phát sinh nếu tiếp tục thay đổi.",
+    "difficulty": "Hard - Subjective descriptors & Professional boundary"
+  },
+  {
+    "id": 31,
+    "topic": "Rủ rê đi đá bóng & Thay đổi sân phút chót",
+    "dialogue": "Cáp kèo: Ae ơi, sân 7h tối nay ở Chu Văn An bị hủy r, họ bảo sửa đèn 🏟️\nĐức: Vãi, s báo muộn v m? Ae chuẩn bị đi hết r.\nHùng: Có sân nào quanh đó k? Sân Thượng Đình xem còn chỗ k.\nCáp kèo: Đang gọi... Họ bảo còn sân 8h30, hơi muộn ae thấy s?\nNam: 8h30 thì đá xong 10h muộn quá, mai t còn đi làm sớm.\nĐức: Hay qua sân cỏ nhân tạo chỗ Định Công đi, t quen ông chủ ở đó.\nCáp kèo: Check lẹ đi Đức ơi.\nĐức: Đợi 1p... Ok còn sân 7h15 nhé. Ae chốt lẹ t đặt cọc.\nHùng: Ok dứt đi m. Địa chỉ cụ thể s?\nĐức: Ngõ 123 Định Công nhé. Sân số 2.\nCáp kèo: Ok ae, thay đổi kế hoạch nhé: 7h15 sân Định Công. Ai k đi đc báo sớm.\nNam: T đi đc, mà ai có đôi giày thừa k cho t mượn, giày t mới rách chưa kịp mua.\nHùng: T có đôi size 41 nè, m đi vừa k?\nNam: Gút chóp, vừa khít lun. Tks m.\nCáp kèo: Chốt nhé, 7h có mặt khởi động.",
+    "summary": "Trận bóng đá lúc 19:00 tại sân Chu Văn An bị hủy. Nhóm thống nhất chuyển sang sân Định Công vào lúc 19:15 nhờ mối quan hệ của Đức. Hùng cũng đồng ý cho Nam mượn giày đá bóng.",
+    "difficulty": "Medium - Logistics change"
+  },
+  {
+    "id": 32,
+    "topic": "Drama làm bài tập nhóm (Ghosting)",
+    "dialogue": "Trưởng nhóm: @Duy ơi, phần của m đâu r? Deadline là 12h trưa nay mà h t chưa thấy j 🚩\nLinh: T nhắn tin riêng nó cũng k rep, seen r bỏ đó.\nHoa: S đến lúc nộp bài là nó hay 'mất tích' v nhỉ? Lần trc cũng thế.\nTrưởng nhóm: Duy ơi, m mà k gửi là t gạch tên m khỏi danh sách nhóm đó nhé. K đùa đâu.\nDuy: Sr mng, t bị hỏng máy tính h mới sửa xong 😭\nLinh: Lí do này nghe quen quá m ơi. Hỏng máy s k báo từ hôm qua?\nDuy: T tưởng sửa nhanh ai dè thợ bảo phải thay màn hình.\nTrưởng nhóm: Thế h m làm xong chưa? Gửi file thô đây t edit cho.\nDuy: T mới làm đc 50% thui... Để t làm nốt trong chiều nay.\nHoa: K kịp đâu, 2h chiều nay phải thuyết trình r.\nTrưởng nhóm: Thôi Duy nghỉ đi. Phần của m t vs Linh làm bù r. T sẽ báo cáo lại vs giảng viên là m k tham gia.\nDuy: Ơ m, đừng ác v chứ. Cho t cơ hội đi.\nTrưởng nhóm: K nói nhìu. Ae làm vc công bằng tí đi.",
+    "summary": "Duy chậm deadline bài tập nhóm với lý do hỏng máy tính nhưng không được nhóm chấp nhận vì thường xuyên trốn tránh trách nhiệm. Trưởng nhóm quyết định gạch tên Duy và báo cáo giảng viên, mặc cho Duy xin lỗi.",
+    "difficulty": "Hard - Conflict & Social consequence"
+  },
+  {
+    "id": 33,
+    "topic": "Khiếu nại tiếng ồn trong chung cư",
+    "dialogue": "Cư dân 1002: Nhà 1003 ơi, mng làm ơn bớt ồn đc k? Nhà e có con nhỏ đang ngủ.\nCư dân 1003: Dạ sr b, nhà e đang có tiệc tân gia xíu. Mng sẽ cố gắng giữ trật tự.\nCư dân 1002: Đây là lần thứ 3 trong tuần r đó ạ. Hơn 11h đêm r mà vẫn hát karaoke là s?\nCư dân 1005: E ở tầng dưới mà cũng nghe thấy rung cả trần nè.\nCư dân 1003: Chỉ nốt hnay thôi mng thông cảm giúp e.\nCư dân 1002: E báo bảo vệ r đó. Nếu k dừng là họ lên lập biên bản đấy ạ.\nCư dân 1003: B làm j mà gắt v? Mới có 11h thôi mà.\nCư dân 1005: Quy định chung cư là sau 10h phải im lặng r b ơi. B đọc nội quy chưa?\nCư dân 1003: Thôi đc r, e tắt nhạc đây. Mệt mấy b ghê.\nCư dân 1002: Tks b đã hợp tác.",
+    "summary": "Cư dân phòng 1002 và 1005 khiếu nại phòng 1003 về việc hát karaoke gây ồn lúc đêm muộn. Sau khi bị đe dọa báo bảo vệ và nhắc nhở về nội quy chung cư, phòng 1003 đã đồng ý tắt nhạc.",
+    "difficulty": "Medium - Neighborhood dispute"
+  },
+  {
+    "id": 34,
+    "topic": "Bàn luận về ChatGPT và AI trong công việc",
+    "dialogue": "Minh: Ae thấy con GPT-4o mới ra s? T thấy nó dịch thuật đỉnh vcl.\nTuấn: T dùng nó để viết code, tiết kiệm đc bao nhiu thời gian luôn m ạ.\nAn: Nma t lo quá, cứ đà này mấy ae ltv như mình sớm muộn cũng bị thay thế thôi.\nMinh: Thay thế s đc m, nó chỉ là công cụ thôi. Quan trọng là mình biết dùng nó để tối ưu vc.\nTuấn: Đúng r, nó hay bị hallucination (bịa chuyện) lắm, k check lại là toang á.\nAn: Hôm qua t bảo nó tóm tắt văn bản pháp luật mà nó chế ra mấy điều luật k có thật lun.\nMinh: Kkk thì m phải đưa context kĩ vào. Prompt engineering là cả một nghệ thuật đó.\nAn: Thế m có dùng bản Plus trả phí k?\nMinh: Có chứ, 20$/tháng mà giúp t làm vc nhanh gấp đôi thì quá rẻ.\nTuấn: T vẫn dùng bản free, đợi khi nào đi làm có nhìu task khó mới mua.\nAn: Thôi để t vọc thử tí xem s. Hy vọng k bị đuổi việc sớm kkk.",
+    "summary": "Nhóm bạn thảo luận về ưu và nhược điểm của ChatGPT-4o. Minh và Tuấn đánh giá cao khả năng hỗ trợ code và dịch thuật, trong khi An lo ngại về việc AI thay thế con người và lỗi đưa thông tin sai lệch. Minh khuyên nên học cách sử dụng prompt hiệu quả.",
+    "difficulty": "Medium - Tech discussion"
+  },
+  {
+    "id": 35,
+    "topic": "Hẹn lịch đi sửa xe máy",
+    "dialogue": "Khách: Alo shop ơi, xe e đi cứ bị kêu lộc cộc ở phía bánh sau á 🛵\nTiệm xe: Chắc do nhông sên dĩa hoặc vòng bi r b. B mang qua mình check cho.\nKhách: Tầm mấy h qua thì vắng b nhở? E sợ chờ lâu.\nTiệm xe: B qua tầm 9h sáng hoặc 2h chiều là đẹp nhất. Đừng qua khung h tan tầm.\nKhách: Chiều nay 2h e qua nhá. Sửa cái đó mất lâu k b?\nTiệm xe: Check thì nhanh tầm 15p, nếu thay đồ thì mất khoảng 45p nữa.\nKhách: Giá tầm nhiu b để e chuẩn bị tiền?\nTiệm xe: Vòng bi thì rẻ tầm 100-200k, còn bộ nhông sên dĩa xịn thì tầm 500-700k b nhé.\nKhách: Ok b. Có bảo hành j k ạ?\nTiệm xe: Bảo hành 6 tháng cho b yên tâm nhé.\nKhách: Ok chốt 2h chiều nay e qua địa chỉ ở Trần Thái Tông đúng k?\nTiệm xe: Dạ đúng r b. Tới alo e.",
+    "summary": "Khách hàng hẹn sửa xe máy bị kêu ở bánh sau vào lúc 14:00 chiều nay. Tiệm xe dự báo lỗi do vòng bi hoặc nhông sên dĩa với chi phí từ 100k đến 700k và cam kết bảo hành 6 tháng.",
+    "difficulty": "Easy - Service booking"
+  },
+  {
+    "id": 36,
+    "topic": "Chia buồn và hỏi thăm đám tang",
+    "dialogue": "Lan: Mng ơi, t vừa nghe tin bà nội của thèng Nam mới mất sáng nay.\nHùng: Ôi s v? Hôm trc thấy Nam bảo bà vẫn khỏe mà.\nLan: Bà bị đột quỵ m ạ, đưa đi viện k kịp.\nHoa: Tội nghiệp Nam quá, nó quấn quýt bà nhất nhà.\nLan: Ae mình định khi nào qua viếng? Đám tang tổ chức ở nhà tang lễ Phùng Hưng.\nHùng: T7 này đc k mng? Tầm 9h sáng ae tập trung đi chung.\nHoa: T7 t lại bận đi ăn cưới dưới quê r. Có đi tối t6 đc k?\nLan: Để t hỏi lại Nam xem tối có viếng đc k. Thường thì tối họ chỉ để gia đình quây quần thôi.\nHùng: Nếu k thì Hoa gửi tiền phúng điếu ae mang qua hộ cũng đc.\nHoa: Ừ, thế Lan cầm giúp t 500k nhé. Có j t gửi qua bank cho m.\nLan: Ok Hoa. Vậy chốt Hùng vs Lan đi sáng t7 nhé. 8h45 tập trung ở cổng trường.\nHùng: Nhất trí.",
+    "summary": "Nhóm bạn hay tin bà nội Nam qua đời do đột quỵ. Lan và Hùng thống nhất đi viếng vào 9:00 sáng thứ Bảy tại nhà tang lễ Phùng Hưng. Hoa do bận việc riêng nên gửi tiền phúng điếu nhờ Lan chuyển giúp.",
+    "difficulty": "Medium - Social etiquette"
+  },
+  {
+    "id": 37,
+    "topic": "Lập nhóm mua chung vé số (Vietlott)",
+    "dialogue": "Hào: Ae ơi, Jackpot lên 150 tỷ r. Làm tí vận may k? 💸\nTùng: Chơi đi m, mỗi người góp 50k làm cái bao 7 cho nó máu.\nQuốc: T tham gia với. Mua mấy bộ số m?\nHào: Góp đc 300k thì mua đc bao 8 đó. Cơ hội trúng cao hơn.\nTùng: Ok, Hào đứng ra mua nhé. Nhớ chụp ảnh vé gửi vô nhóm làm bằng chứng.\nHào: Biết r, t mà bùng thì ae cứ đến nhà t mà dỡ ngói kkk.\nQuốc: Mà trúng thì chia s m? Chia đều hay tính theo tỉ lệ đóng góp?\nTùng: Góp bằng nhau thì chia đều chứ hỏi lạ v m.\nQuốc: T định góp 100k đc k? Cho t chiếm tỉ lệ cao tí.\nHào: Thôi chia đều cho dễ m ơi, mất công tính toán đau đầu.\nQuốc: Ok 50k thì 50k. Đã bank r đó Hào.\nHào: Nhận đc của Quốc vs Tùng r nhé. Để chiều t ra đại lý xúc lun.\nTùng: Hy vọng đổi đời ae ơi!",
+    "summary": "Hào, Tùng và Quốc cùng góp mỗi người 50.000đ để mua vé số Vietlott bao 8 khi giải thưởng lên đến 150 tỷ đồng. Hào chịu trách nhiệm mua vé và gửi ảnh xác nhận vào nhóm, mọi người thống nhất nếu trúng sẽ chia đều.",
+    "difficulty": "Easy - Money pool"
+  },
+  {
+    "id": 38,
+    "topic": "Xung đột về việc trả nợ chậm",
+    "dialogue": "A: M ơi, cái 2tr tháng trc m mượn t khi nào trả đc v? T đang cần tiền đóng học phí.\nB: Sry m, dạo này t kẹt quá. Cho t khất đến cuối tháng đc k?\nA: Cuối tháng là bao h? M hứa từ tháng trc r mà vẫn chưa thấy j.\nB: T bít r, nma lương t chưa về, chủ shop lại đang nợ lương t nữa.\nA: M cứ nói thế hoài. T thấy m vẫn đi ăn lẩu, đi xem phim vs ngy mà?\nB: Cái đó là ngy t bao chứ t làm j có tiền m ơi.\nA: Thôi m bớt xạo đi. Trả trc cho t 1tr cũng đc, t đang cần gấp thật sự.\nB: H t chỉ còn đúng 200k trong túi thôi. M lấy tạm k?\nA: Vãi, 200k thì bõ bèn j. M đi vay ai trả cho t đi chứ đừng để mất tình ae.\nB: Để t hỏi thử thèng C xem nó có cho vay k r t báo m sau.\nA: Tối nay m k có câu trả lời là t qua nhà m nói chuyện vs bố mẹ m đó.\nB: Đừng m, t sẽ cố gắng mà.",
+    "summary": "A đòi B món nợ 2 triệu đồng đã quá hạn từ lâu. Mặc cho B đưa ra lý do khó khăn tài chính, A vẫn gay gắt yêu cầu trả trước ít nhất 1 triệu đồng và đe dọa sẽ báo cho bố mẹ B nếu không được giải quyết trong tối nay.",
+    "difficulty": "Hard - High emotion & Conflict"
+  },
+  {
+    "id": 39,
+    "topic": "Bàn kế hoạch đi xem bóng đá tại sân vận động",
+    "dialogue": "Vinh: Việt Nam vs Thái Lan tuần sau đá ở Mỹ Đình kìa ae. Đi xem k? ⚽\nLong: Đi chứ, trận này hot vãi. Vé chắc lại bị phe đẩy giá lên trời r.\nVinh: T thấy trên web chính thức chưa mở bán, chắc t2 tuần sau mới có.\nKiên: Ae mình săn vé online đi. T có kinh nghiệm săn vé mấy năm r.\nVinh: Ok, Kiên lo vụ săn vé nhá. Ae mình mua khán đài B cho nó nhiệt.\nLong: Khán đài B tầm bao nhiu m?\nKiên: Chắc tầm 600k-800k tùy vị trí m ạ.\nVinh: Có cần mua áo đỏ vs cờ k mng?\nLong: Mua chứ, ra sân phải nhuộm đỏ một vùng mới máu. Để t đặt trên Shopee cho rẻ.\nKiên: Nhớ mua thêm cái kèn vuvuzela nữa nhé kkk.\nVinh: Thôi kèn đó ồn lắm, bị cấm r hay sao á.\nLong: Vậy thôi mua cờ cầm tay là đc r. Chốt kèo nhé!",
+    "summary": "Vinh, Long và Kiên lên kế hoạch đi xem trận bóng đá Việt Nam - Thái Lan tại sân Mỹ Đình. Kiên sẽ phụ trách săn vé online ở khán đài B, còn Long sẽ mua áo và cờ đỏ để cổ vũ.",
+    "difficulty": "Easy - Activity planning"
+  },
+  {
+    "id": 40,
+    "topic": "Review quán ăn mới mở và cái kết",
+    "dialogue": "Linh: Mng đừng bao h ra cái quán mì cay ở đường X nhé, tởn tới già 🤮\nPhương: S v bà? Thấy trên TikTok review khen dữ lắm mà.\nLinh: Review thuê hết đó b ơi. T đi ăn thấy nhân viên thái độ lồi lõm, gọi món 30p mới ra.\nQuang: Đồ ăn s m? Ngon k?\nLinh: Mì thì mặn chát, tôm thì k tươi. T ăn về xong bị tào tháo đuổi cả đêm qua nè.\nPhương: Vãi, thật á? T tí nữa thì định rủ ngy ra đó ăn sn.\nLinh: May cho bà đó. Né gấp đi. Quán đó chỉ đc cái trang trí đẹp để sống ảo thôi.\nQuang: T thấy quán đó dạo này bị bóc phốt nhìu lắm trên hội Review đồ ăn mà.\nLinh: Ờ, t k đọc trc nên mới dính chưởng. Cay thật sự.\nQuang: Thôi coi như của đi thay người m ạ. Lần sau ăn đâu check kĩ vào.\nLinh: Gật đầu. Từ nay chừa mấy quán hot trend trên TikTok.",
+    "summary": "Linh cảnh báo mọi người không nên ăn tại quán mì cay ở đường X do đồ ăn không tươi, mặn và phục vụ kém. Cô cho rằng các bài review trên TikTok là thuê và bản thân đã bị ngộ độc thực phẩm sau khi ăn ở đây.",
+    "difficulty": "Medium - Subjective review & Health incident"
+  },
+  {
+    "id": 41,
+    "topic": "Hỏi đường và chỉ đường đi phượt",
+    "dialogue": "Phượt thủ 1: Ae ơi, cung đường từ Hà Giang sang Cao Bằng h đi đường nào đẹp nhở? 🏍️\nPhượt thủ 2: Đi QL34 m ơi, đường đó đẹp nma hơi nhìu ổ gà xíu.\nPhượt thủ 1: T nghe bảo đoạn Bảo Lạc đang sửa đường, đi có khó k?\nPhượt thủ 3: Đang làm cầu nên hơi bụi m ạ, xe gầm thấp đi hơi mệt đó.\nPhượt thủ 1: Thế có cung nào đi qua mấy bản làng đẹp đẹp k m?\nPhượt thủ 2: M thử rẽ vào đường tỉnh lộ 212 đi, xuyên qua rừng trúc đẹp lắm.\nPhượt thủ 1: Ok m. Có trạm xăng nào gần đó k? T sợ hết xăng giữa rừng.\nPhượt thủ 3: Đổ đầy bình ở TT Bảo Lạc đi, vào rừng là k có cây xăng nào đâu, chỉ có bán lẻ chai nhựa thôi.\nPhượt thủ 1: Gút chóp. Tks ae nhìu nha. Để t lưu lại map.",
+    "summary": "Một phượt thủ hỏi đường từ Hà Giang sang Cao Bằng. Các thành viên tư vấn nên đi QL34 hoặc tỉnh lộ 212 để có cảnh đẹp, đồng thời lưu ý về việc sửa đường tại Bảo Lạc và nhắc nhở đổ đầy xăng trước khi vào đoạn đường rừng.",
+    "difficulty": "Medium - Information gathering"
+  },
+  {
+    "id": 42,
+    "topic": "Đặt mua đồ cũ (Pass đồ) trên Facebook",
+    "dialogue": "Người mua: Chị ơi, cái váy trắng chị đăng pass còn k ạ?\nNgười bán: Còn b ơi. Váy đó mình mới mặc đúng 1 lần đi đám cưới thôi.\nNgười mua: Size j chị nhở? E cao 1m6 nặng 50kg mặc vừa k?\nNgười bán: Size S b nhé. Số đo đó mặc bao xinh lun, tôn dáng lắm.\nNgười mua: Giá s chị? Chị có fix thêm k ạ?\nNgười bán: Mình mua mới 500k, pass lại 250k. B nhiệt tình mình bớt 20k tiền ship thôi.\nNgười mua: Chị có ảnh thật mặc váy đó k gửi e xem vs.\nNgười bán: (Gửi ảnh) Đây b nhé. Chất vải voan lụa cực mát.\nNgười mua: Đẹp quá. Chị ở đâu e qua lấy hay chị ship ạ?\nNgười bán: Mình ở Thanh Xuân. B ck trc mình freeship cho b lun.\nNgười mua: Ok chị. Cho e stk ạ. E lấy cái này nhé.\nNgười bán: 098xxx - MB Bank b nhé. Nhận đc tiền mình gửi ship lun.",
+    "summary": "Người mua liên hệ hỏi mua váy trắng cũ size S với giá 230.000đ (đã giảm giá). Sau khi xem ảnh thật và thỏa thuận về việc chuyển khoản trước để được miễn phí vận chuyển, người mua quyết định chốt đơn.",
+    "difficulty": "Easy - Transaction"
+  },
+  {
+    "id": 43,
+    "topic": "Xếp lịch tập văn nghệ cho công ty",
+    "dialogue": "HR: Ae ơi, sắp tới kỉ niệm 10 năm thành lập cty, phòng mình phải đóng góp 1 tiết mục nhé.\nThắng: Hát đồng ca đi cho dễ, chứ nhảy nhót t chịu, người cứng như khúc gỗ.\nHoa: Hát thì nhạt lắm, làm tiết mục nhảy hiện đại mix với kịch đi mng.\nHR: Ý kiến Hoa hay đó. Thắng k biết nhảy thì đóng vai kịch đi.\nThắng: Thôi, cho t làm chân hậu cần cũng đc kkk.\nHR: K đc, ai cũng phải tham gia. Chiều mai 5h sau h làm ae tập trung ở sảnh để tập buổi đầu nhé.\nHoa: 5h sớm quá, e vẫn còn task chưa xong. 5h30 đc k ạ?\nHR: Ok 5h30. Ae nhớ mang quần áo thoải mái đi để tập nhảy nhé.\nThắng: Có mời thầy dạy k b? Chứ mình tự tập chắc nhìn buồn cười lắm.\nHR: Có nhé, t thuê giáo viên bên trung tâm về dạy cho mình 5 buổi.\nThắng: Thế thì yên tâm r. Hy vọng k làm trò hề trên sân khấu.",
+    "summary": "Phòng nhân sự lên kế hoạch tập tiết mục văn nghệ (nhảy hiện đại kết hợp kịch) cho lễ kỷ niệm công ty. Nhóm thống nhất tập buổi đầu tiên vào lúc 17:30 chiều mai dưới sự hướng dẫn của giáo viên thuê ngoài.",
+    "difficulty": "Medium - Planning & Coordination"
+  },
+  {
+    "id": 44,
+    "topic": "Phàn nàn về dịch vụ giao hàng chậm",
+    "dialogue": "Khách: Shop ơi, s đơn hàng của e đặt từ tuần trc mà h vẫn chưa thấy giao v? 📦\nShop: Dạ b đợi mình check lại mã vận đơn... À, đơn của b đang bị kẹt ở kho phân loại b ạ.\nKhách: Kẹt j mà tận 4 ngày r k thấy di chuyển? E đang cần gấp để đi du lịch.\nShop: Dạ do đợt này bên vận chuyển đang bị quá tải đơn hàng ạ. Shop rất xin lỗi b.\nKhách: Giờ e muốn hủy đơn có đc k? Chứ lúc e đi r hàng mới tới thì ai nhận.\nShop: Dạ hàng đã xuất kho r nên k hủy trên hệ thống đc ạ. B vui lòng đợi thêm 1-2 ngày nữa giúp shop.\nKhách: Nếu mai k tới là e từ chối nhận hàng luôn đó nhé.\nShop: Dạ shop đã hối thúc bên bưu cục r ạ. Mong b thông cảm cho shop.\nKhách: Làm ăn chán quá. Lần sau chắc e k dám đặt bên mình nữa.\nShop: Dạ shop thành thật xin lỗi b. Shop sẽ tặng b mã giảm giá cho lần mua sau ạ.",
+    "summary": "Khách hàng bức xúc vì đơn hàng bị kẹt tại kho phân loại 4 ngày chưa giao. Dù shop đã giải thích do vận chuyển quá tải và hứa sẽ thúc giục bưu cục, khách hàng vẫn đe dọa sẽ hủy đơn nếu ngày mai hàng không tới.",
+    "difficulty": "Medium - Complaint handling"
+  },
+  {
+    "id": 45,
+    "topic": "Trao đổi về việc mua quà tặng sếp",
+    "dialogue": "Trưởng nhóm: Sắp tới sn sếp Tổng, ae mình góp tiền mua quà j cho sang tí nhở?\nNam: Sếp thích chơi golf đó, mua bộ gậy mới k mng?\nLinh: Bộ gậy xịn đắt lắm, quỹ nhóm mình chắc k đủ đâu.\nTrưởng nhóm: Hay mua chai rượu ngoại đi? Tầm 3-5tr là có chai ngon r.\nNam: Rượu thì nhìu người tặng lắm, sợ k ấn tượng.\nLinh: E thấy sếp hay đeo đồng hồ, hay mình mua cái hộp xoay đồng hồ bằng gỗ cao cấp ấy.\nTrưởng nhóm: Ý này hay nè! Vừa tinh tế vừa đúng sở thích của sếp.\nNam: Ok e duyệt. Giá tầm nhiu bà?\nLinh: Tầm 2tr5 đến 3tr là có cái đẹp r. Ae mình 10 người, mỗi người 300k là đủ.\nTrưởng nhóm: Chốt nhé. Linh đi mua giúp ae luôn nhé, m có gu thẩm mỹ tốt nhất nhóm.\nLinh: Ok sếp. Để e đặt hàng lun cho kịp sn.\nNam: Tks Linh nhé.",
+    "summary": "Nhóm bạn thảo luận mua quà sinh nhật cho sếp Tổng. Sau khi cân nhắc gậy golf và rượu, nhóm chốt mua hộp xoay đồng hồ cao cấp với chi phí 300k/người. Linh được tin tưởng giao nhiệm vụ đi mua quà.",
+    "difficulty": "Easy - Group decision"
+  },
+  {
+    "id": 46,
+    "topic": "Đầu tư Crypto và những cái kết đắng",
+    "dialogue": "A: Ae còn giữ con PEPE k? Thấy nó đang bay màu kìa 📉\nB: T cắt lỗ từ hôm qua r m ơi. Chia đôi tài khoản r còn đâu.\nC: T vẫn đang gồng nè. Nghe mấy ông trên Telegram bảo sắp tới nó sẽ pump lại.\nA: Pump j tầm này m, BTC đang sập thì mấy con memecoin này đi bụi hết.\nB: Đúng là chơi hệ tâm linh có ngày ra đê mà ở.\nC: Thế h nên vào con nào m nhở? T tính bắt đáy con SOL.\nA: Đợi nó về tầm 80$ đi r hãy vào. Giờ vào dễ dính bulltrap lắm.\nB: T bỏ, h t rút tiền về gửi tiết kiệm cho lành. Đau tim quá r.\nC: Nhát thế m. Phải có niềm tin vào công nghệ chứ kkk.\nA: Công nghệ j mấy con ếch này. Thôi ae bảo trọng nhé.\nC: Đợi đấy, cuối năm t mua Roll-Royce t chở 2 m đi chơi.\nB: Gớm, lúc đó chắc m đang đi xe ôm công nghệ thì có.",
+    "summary": "Nhóm bạn thảo luận về việc đầu tư tiền ảo (Crypto). Trong khi A và B đã cắt lỗ hoặc đứng ngoài quan sát do thị trường sập, C vẫn quyết định tiếp tục giữ lệnh với hy vọng giá sẽ tăng lại, dù bị bạn bè cảnh báo rủi ro.",
+    "difficulty": "Medium - Finance slang & Sentiment"
+  },
+  {
+    "id": 47,
+    "topic": "Lên lịch buổi hẹn hò đầu tiên (First Date)",
+    "dialogue": "Nam: Mai e rảnh k? Mình đi cf nói chuyện tí nhở ☕\nNữ: Mai e bận đi học thêm mất r. Tối t7 đc k a?\nNam: Ok tối t7. E thích đi đâu? Phố đi bộ hay lên mạn Hồ Tây?\nNữ: E thích chỗ nào yên tĩnh tí ạ, chứ phố đi bộ đông lắm e sợ.\nNam: Thế qua cái quán cf sách ở mạn Nguyễn Du đi. View đẹp mà cực yên tĩnh.\nNữ: Dạ vâng. Tầm mấy h a qua đón e?\nNam: 7h30 nhá. Cho e chuẩn bị lồng lộn tí kkk.\nNữ: Hihi e mặc bth thui. Mà a nhớ mang mũ bảo hiểm cho e nhé.\nNam: Biết r, mũ hồng đúng k? E thích uống j để a đặt bàn trc.\nNữ: E uống trà đào cam sả thui ạ.\nNam: Ok chốt. T7 gặp nhé.\nNữ: Vâng a.",
+    "summary": "Nam và bạn gái hẹn hò buổi đầu tiên vào tối thứ Bảy lúc 19:30 tại một quán cà phê sách ở Nguyễn Du. Nam sẽ qua đón và chuẩn bị sẵn mũ bảo hiểm cũng như đặt bàn trước cho bạn gái.",
+    "difficulty": "Easy - Planning"
+  },
+  {
+    "id": 48,
+    "topic": "Bàn tán về nhân viên mới (Intern)",
+    "dialogue": "Linh: Mng thấy bé thực tập sinh mới vào phòng mình s? ✨\nTuấn: Trông cũng lanh lợi đó, nma có vẻ hơi 'gen Z' quá, đi làm toàn mặc áo crop-top.\nHoa: Thời buổi h s quan trọng chuyện ăn mặc m. Quan trọng là làm đc việc k thôi.\nLinh: T thấy nó làm task nhanh phết. Giao cái file excel mà 15p sau đã xong r.\nTuấn: Chắc dùng AI hỗ trợ chứ j. T check thấy format nhìn hơi lạ.\nHoa: K kệ nó, miễn ra kết quả đúng là đc. Nhóm mình đang thiếu người mà.\nLinh: Nma nó hơi ít nói nhở? Chào hỏi mng cũng hơi gượng gạo.\nTuấn: Chắc mới đầu còn ngại. Để trưa nay rủ nó đi ăn chung cho dạn người.\nHoa: Ok, Linh rủ nó đi. Ăn bún chả nhé.\nLinh: Đã rủ r nhé, nó bảo vâng ạ kkk.\nTuấn: Mong là nó trụ lại đc qua kỳ thực tập.",
+    "summary": "Nhóm đồng nghiệp nhận xét về thực tập sinh mới. Dù có ý kiến trái chiều về cách ăn mặc và tính cách, cả nhóm vẫn thừa nhận năng lực làm việc nhanh của bạn trẻ và quyết định rủ đi ăn trưa để gắn kết hơn.",
+    "difficulty": "Medium - Workplace social"
+  },
+  {
+    "id": 49,
+    "topic": "Hỏi thủ tục làm lại CCCD gắn chip",
+    "dialogue": "Dân: Mng ơi cho e hỏi h làm lại CCCD gắn chip có cần về quê k ạ?\nAdmin: B làm ở nơi tạm trú đc nhé, miễn là có thông tin trên hệ thống dữ liệu dân cư quốc gia.\nDân: E làm ở HN thì qua chỗ nào ạ? E ở quận Đống Đa.\nAdmin: B qua Công an quận ở chỗ Thái Hà nhé. Nhớ mang theo sổ hộ khẩu (nếu còn) hoặc giấy xác nhận cư trú.\nDân: Có phải hẹn lịch trc k ạ?\nAdmin: Nên lên app VNeID đặt lịch trc cho nhanh b ơi, k là ra đó đợi cả ngày á.\nDân: Phí làm lại là bao nhiu ạ?\nAdmin: Tầm 50k-70k tùy trường hợp b nhé.\nDân: Bao lâu thì nhận đc thẻ ạ?\nAdmin: Tầm 2 tuần đến 1 tháng. B có thể đăng ký nhận tại nhà qua bưu điện cho tiện.\nDân: Dạ e cảm ơn admin nhìu ạ.",
+    "summary": "Một người dân hỏi về thủ tục làm lại CCCD gắn chip tại Hà Nội. Admin hướng dẫn làm tại nơi tạm trú, khuyên đặt lịch qua VNeID và lưu ý về lệ phí cũng như thời gian nhận thẻ từ 2 tuần đến 1 tháng.",
+    "difficulty": "Medium - Administrative procedure"
+  },
+  {
+    "id": 50,
+    "topic": "Tranh cãi việc nuôi chó trong căn hộ",
+    "dialogue": "A: Chủ nhà ơi, phòng 402 lại để chó phóng uế ra hành lang kìa 🐕‍🦺\nChủ nhà: Để e check camera r làm việc vs bạn đó ạ.\nPhòng 402: Ơ e dọn r mà mng? Chắc lúc nãy e sơ ý tí.\nA: B dọn nma vẫn còn mùi lắm. Chung cư mini hẹp, b nuôi chó thì phải giữ vệ sinh chung chứ.\nPhòng 402: Thì e cũng cố gắng lắm r, chó nó buồn đi vệ sinh e cản s đc.\nChủ nhà: Quy định nhà mình là k đc nuôi vật nuôi gây ồn và mất vệ sinh. Nếu bạn 402 k khắc phục là e phải mời b chuyển đi đó.\nPhòng 402: Đừng a, e sẽ mua tã cho nó đeo ạ. Sry mng nhìu.\nA: B nhớ xịt khử mùi nữa nhé, chứ mùa hè này kinh lắm.\nPhòng 402: Dạ vâng e bít r ạ.\nChủ nhà: Đây là lần cuối e nhắc nhở nhé. Hy vọng mng tự giác.",
+    "summary": "Cư dân khiếu nại phòng 402 về việc để chó đi vệ sinh bừa bãi ở hành lang. Chủ nhà đã cảnh cáo sẽ chấm dứt hợp đồng nếu tình trạng này tái diễn. Người nuôi chó đã xin lỗi và cam kết sẽ đeo tã cho thú cưng.",
+    "difficulty": "Medium - Conflict & Resolution"
+  },
+  {
+    "id": 51,
+    "topic": "Tư vấn Skincare cho da mụn",
+    "dialogue": "Khách: Shop ơi da e dạo này lên mụn ẩn nhìu quá, tư vấn giúp e combo nào nhẹ dịu với 🧴\nShop: Chào b, b cho shop hỏi da b là da dầu hay da khô ạ?\nKhách: Da e dầu vùng chữ T nma 2 bên má lại hơi khô á.\nShop: Vậy là da hỗn hợp thiên dầu r. B nên dùng BHA để đẩy mụn ẩn nhé.\nKhách: Dùng BHA có bị bong tróc k shop? E sợ bị kích ứng lắm.\nShop: B dùng nồng độ 2% thôi và dùng 2 lần/tuần để da quen dần ạ. Nhớ kết hợp kem dưỡng phục hồi.\nKhách: Shop có loại nào của Obagi hay Paula's Choice k?\nShop: Dạ bên mình có cả 2 ạ. Paula's Choice thì êm hơn cho người mới bắt đầu.\nKhách: Thế lấy e 1 lọ PC vs 1 kem dưỡng B5 của La Roche Posay nhé.\nShop: Ok b. Tổng của b là 1tr200k freeship ạ. B cho shop xin địa chỉ nha.\nKhách: (Gửi địa chỉ) Check ib shop nhé.",
+    "summary": "Khách hàng có da hỗn hợp thiên dầu và mụn ẩn nhờ tư vấn mỹ phẩm. Shop khuyên dùng BHA 2% kết hợp kem dưỡng phục hồi. Khách đã chốt mua combo của Paula's Choice và La Roche Posay với giá 1.2 triệu đồng.",
+    "difficulty": "Medium - Domain specific (Beauty)"
+  },
+  {
+    "id": 52,
+    "topic": "Sự cố hỏng điện nước giữa đêm",
+    "dialogue": "Vợ: A ơi dậy đi, nhà vệ sinh bị vỡ ống nước r, tràn hết ra sàn kìa! 🌊\nChồng: Cái j? Đang đêm hôm s lại vỡ đc?\nVợ: E cũng k bít, chắc do áp lực nước mạnh quá. A khóa van tổng lại đi.\nChồng: Đợi tí... Van tổng nó rỉ sét quá k vặn đc nè.\nVợ: Thôi chết r, gọi thợ ngay đi a, k nó ngập hết cả phòng khách h.\nChồng: Tầm này 1h sáng ai làm m ơi.\nVợ: Thử gọi số 'Cứu hộ điện nước 24/7' trên mạng xem.\nChồng: Đang gọi... Họ bảo 20p nữa có người qua. Phí ban đêm hơi cao đó.\nVợ: Bao nhiu cũng phải trả a ơi, k hỏng hết sàn gỗ h.\nChồng: Ok họ đang tới r. M lấy giẻ lau bớt nước đi.\nVợ: May quá, tí thì toang.",
+    "summary": "Nhà vệ sinh bị vỡ ống nước lúc 1 giờ sáng khiến nước tràn ra nhà. Sau khi không thể tự khóa van tổng, hai vợ chồng đã phải gọi thợ cứu hộ 24/7 đến xử lý gấp để tránh làm hỏng sàn gỗ.",
+    "difficulty": "Medium - Emergency situation"
+  },
+  {
+    "id": 53,
+    "topic": "Hỏi kinh nghiệm luyện thi IELTS",
+    "dialogue": "Sĩ tử 1: Mng ơi cho e xin tips tăng band Reading với, e mãi k lết lên đc 6.0 📚\nSĩ tử 2: M hay sai ở dạng nào? True/False/Not Given hay Matching Headings?\nSĩ tử 1: E hay bị lừa ở mấy câu Not Given á, cứ suy luận quá đà.\nSĩ tử 3: Đừng suy luận b ơi. Thông tin k có trong bài thì cứ mạnh dạn chọn Not Given.\nSĩ tử 2: M nên luyện bộ Cam 10-18 nhé, làm đi làm lại cho quen mindset của họ.\nSĩ tử 1: Có cần học từ vựng theo chủ đề k ạ?\nSĩ tử 3: Có chứ, đặc biệt là mấy từ đồng nghĩa (synonyms). Họ toàn dùng paraphrase thui.\nSĩ tử 1: Mng có học trung tâm nào hay k hay tự học ạ?\nSĩ tử 2: T tự học trên YouTube kênh của thầy Simon á, dạy rất thực tế.\nSĩ tử 1: Dạ e cảm ơn mng nhìu. Quyết tâm thi lại lần nữa!",
+    "summary": "Một bạn học sinh hỏi kinh nghiệm cải thiện kỹ năng Reading trong kỳ thi IELTS. Các thành viên khác tư vấn nên tập trung vào bộ đề Cambridge, học từ vựng đồng nghĩa và tham khảo kênh YouTube của thầy Simon.",
+    "difficulty": "Easy - Knowledge sharing"
+  },
+  {
+    "id": 54,
+    "topic": "Chuyến bay bị Delay và thủ tục bồi thường",
+    "dialogue": "Hành khách: E ơi, s chuyến VN123 của c bị lùi h bay tận 4 tiếng v? ✈️\nStaff: Dạ do điều kiện thời tiết xấu tại điểm đến nên tàu bay chưa về kịp ạ.\nHành khách: Thế c có đc hỗ trợ j k? Ngồi chờ ở sân bay 4 tiếng mệt lắm.\nStaff: Dạ theo quy định, b sẽ đc nhận phiếu ăn uống trị giá 100k ạ.\nHành khách: C có đc đổi sang chuyến khác sớm hơn k?\nStaff: Dạ hiện các chuyến khác đều đã full chỗ r ạ. Mong c thông cảm.\nHành khách: Nếu delay trên 6 tiếng thì đc bồi thường tiền mặt đúng k e?\nStaff: Dạ đúng r ạ, nma hiện tại mới là 4 tiếng thôi c.\nHành khách: Chán vãi, làm lỡ hết lịch họp của c ở SG.\nStaff: Dạ shop rất xin lỗi c về sự cố này ạ.",
+    "summary": "Chuyến bay của hành khách bị lùi giờ bay 4 tiếng do thời tiết xấu. Nhân viên sân bay thông báo chỉ hỗ trợ phiếu ăn uống 100k và không thể đổi sang chuyến khác do đã hết chỗ. Hành khách tỏ ra bức xúc vì bị lỡ kế hoạch công việc.",
+    "difficulty": "Medium - Customer service & Rules"
+  },
+  {
+    "id": 55,
+    "topic": "Trao đổi công thức nấu món Bún Đậu",
+    "dialogue": "Mẹ bỉm 1: Mng ơi, có ai có bí quyết pha mắm tôm ngon k chỉ e vs 🥣\nMẹ bỉm 2: Mắm tôm phải mua loại mắm tôm Thanh Hóa ấy, màu tím nhạt mới chuẩn.\nMẹ bỉm 1: E mua r, nma pha s cho nó bông bọt lên ạ?\nMẹ bỉm 2: B cho tí đường, quất (tắc), ít rượu trắng r đánh đều tay là nó nổi bọt ngay.\nMẹ bỉm 1: Có cho mỡ nóng k bà?\nMẹ bỉm 2: Có chứ, bí quyết là rưới thêm tí mỡ hành nóng vào, thơm nhức nách lun.\nMẹ bỉm 1: Thế còn đậu phụ thì s cho giòn ạ?\nMẹ bỉm 2: Đậu thái miếng nhỏ, chiên ngập dầu và chiên 2 lần là bao giòn lâu.\nMẹ bỉm 1: Hay quá, để trưa nay e thực hành lun. Tks bà nhé!\nMẹ bỉm 2: K có j, chúc bà thành công.",
+    "summary": "Hai bà mẹ chia sẻ bí quyết nấu bún đậu mắm tôm tại nhà. Bí quyết mắm tôm ngon là dùng rượu trắng đánh bông bọt và thêm mỡ hành nóng. Đậu phụ cần chiên hai lần để đạt độ giòn mong muốn.",
+    "difficulty": "Easy - Recipe sharing"
+  },
+  {
+    "id": 56,
+    "topic": "Khiếu nại việc hoàn tiền (Refund) của App",
+    "dialogue": "User: Support ơi, tui lỡ tay đăng ký gói Premium 1 năm mà tui k muốn dùng, cho tui hoàn tiền đc k?\nSupport: Chào b, b đăng ký qua App Store hay Google Play ạ?\nUser: Tui dùng iPhone nên qua App Store b ơi.\nSupport: Dạ quy định của Apple là b phải gửi yêu cầu hoàn tiền trực tiếp cho họ trong vòng 48h ạ.\nUser: Tui gửi r mà họ báo k đủ điều kiện là s?\nSupport: Chắc do b đã dùng các tính năng trả phí r ạ. Nếu đã dùng r thì họ k hoàn đâu.\nUser: Tui mới mở app ra xem tí thui mà. Tiền tận 1 triệu mấy tiếc quá.\nSupport: B thử viết thư khiếu nại lại cho Apple, trình bày là do trẻ con ấn nhầm xem s ạ.\nUser: Ok để tui thử xem s. App làm ăn j mà k có nút hủy tiền ngay trên app v.\nSupport: Dạ do quy định của kho ứng dụng thôi b ạ. Tụi tui k can thiệp đc.",
+    "summary": "Người dùng yêu cầu hoàn tiền sau khi lỡ tay mua gói dịch vụ Premium. Nhân viên hỗ trợ giải thích rằng việc hoàn tiền do Apple quản lý và khuyên người dùng nên khiếu nại với lý do ấn nhầm để tăng khả năng thành công.",
+    "difficulty": "Medium - Technical/Policy"
+  },
+  {
+    "id": 57,
+    "topic": "Hỏi mua đất nền ở tỉnh (Bất động sản)",
+    "dialogue": "Đầu tư: E ơi, miếng đất ở Long An hôm trc chị xem còn k?\nSale: Dạ còn chị, nma đang có mấy khách khác cũng đang dòm ngó á.\nĐầu tư: Miếng đó pháp lý s e? Có sổ đỏ riêng chưa hay vẫn sổ chung?\nSale: Sổ hồng riêng từng nền chị nhé, thổ cư 100%. Chị mua là sang tên công chứng ngay.\nĐầu tư: Giá h là bao nhiu? Có bớt thêm đc k?\nSale: Chủ đang rao 1 tỷ 2. Nếu chị chốt trong tuần này e xin chủ bớt chị 20 triệu lộc lá.\nĐầu tư: Ngân hàng có cho vay k e? Chị định vay tầm 50%.\nSale: Ngân hàng định giá miếng này cao lắm, cho vay tối đa 70% luôn chị.\nĐầu tư: Ok, mai dẫn chị xuống xem lại lần nữa r chị đặt cọc nhé.\nSale: Dạ vâng, 9h sáng mai e qua đón chị nhé.",
+    "summary": "Một nhà đầu tư hỏi mua miếng đất tại Long An giá 1.2 tỷ đồng. Sale xác nhận đất có sổ hồng riêng, thổ cư 100% và hỗ trợ vay ngân hàng đến 70%. Hai bên hẹn nhau 9:00 sáng mai đi xem lại đất trước khi đặt cọc.",
+    "difficulty": "Medium - Real estate transaction"
+  },
+  {
+    "id": 58,
+    "topic": "Xung đột giữa Bố và Con về việc chọn ngành học",
+    "dialogue": "Bố: Con xem lại đi, học Sư phạm ra trường làm j có tiền. Theo Bách Khoa cho nó oai.\nCon: Nma con k thích kỹ thuật bố ơi, con chỉ muốn đi dạy thôi.\nBố: Dạy dỗ j tầm này, lương ba cọc ba đồng s nuôi nổi vợ con sau này.\nCon: Tiền quan trọng nma con muốn học cái con giỏi. Con mà vào BK là con trượt môn chắc lun.\nBố: M cứ lười học nên mới nói thế. Nhìn con nhà bác Hùng kìa, học CNTT lương nghìn đô r đó.\nCon: Đó là con nhà người ta. Bố cứ ép con thế này thì con k đi học nữa.\nBố: M dám dọa bố à? Bố chỉ muốn tốt cho m thôi.\nCon: Tốt cho con hay là để bố đi khoe vs bạn bè bố?\nBố: ... Thôi đc r, m muốn làm j thì làm. Sau này khổ đừng kêu bố.\nCon: Vâng, con cảm ơn bố đã hiểu cho con.",
+    "summary": "Bố muốn con học Bách Khoa để có tương lai ổn định, nhưng người con kiên quyết chọn Sư phạm theo sở thích. Sau một hồi tranh cãi căng thẳng, người bố đã chấp nhận để con tự quyết định ngành học của mình.",
+    "difficulty": "Hard - Interpersonal conflict & Emotion"
+  },
+  {
+    "id": 59,
+    "topic": "Lên danh sách khách mời đám cưới",
+    "dialogue": "Vợ sắp cưới: A ơi xem lại list khách mời bên nhà a đi, s tận 300 người v? 👰\nChồng sắp cưới: Thì bạn bè cấp 3, đại học r đồng nghiệp cty cũ cty mới nữa m.\nVợ sắp cưới: Nhà hàng mình đặt có 50 bàn thôi, bên e cũng 25 bàn r. A rút bớt đi.\nChồng sắp cưới: Khó quá, k mời người này người kia họ lại trách.\nVợ sắp cưới: Những ai 1-2 năm k nói chuyện thì thôi bỏ qua đi a.\nChồng sắp cưới: Ờ, để a xem lại... Thế bớt mấy ông bên clb bóng đá nhé.\nVợ sắp cưới: Vâng, vs cả mấy người ở quê xa quá chắc họ cũng k lên đc đâu.\nChồng sắp cưới: Ok, để a chốt lại tầm 200 người thôi là vừa đẹp.\nVợ sắp cưới: Thế mới đủ chỗ chứ. À mà nhớ gửi thiệp sớm trc 2 tuần nhé.\nChồng sắp cưới: Biết r vợ ơi.",
+    "summary": "Cặp đôi thảo luận về việc cắt giảm danh sách khách mời đám cưới để phù hợp với quy mô nhà hàng. Người chồng đồng ý giảm từ 300 xuống còn 200 khách bằng cách loại bỏ những người ít liên lạc hoặc ở quá xa.",
+    "difficulty": "Medium - Negotiation"
+  },
+  {
+    "id": 60,
+    "topic": "Tổng kết dự án và Chúc mừng thành công",
+    "dialogue": "Leader: Mng ơi, dự án X đã chính thức GO-LIVE thành công r nhé! 🚀\nAn: Yeaaa, cuối cùng cũng xong. Bao nhiu đêm không ngủ mng ạ.\nBình: Tks Leader đã gánh team quả deadline vừa r nhé.\nLinh: Khách hàng phản hồi s hả a?\nLeader: Họ rất hài lòng, đặc biệt là phần giao diện m làm đó Linh.\nAn: Có thưởng j k sếp ơi? Kkk.\nLeader: Yên tâm, sếp tổng đã duyệt quỹ liên hoan cho phòng mình r. Tối t6 này nhậu nhé.\nBình: Quá đã! Ở đâu sếp ơi?\nLeader: Quán lẩu hải sản chỗ cũ nhé. Ae cứ ăn uống tẹt ga.\nLinh: Tks sếp nhìu nhìu. Làm việc vs team mình là sướng nhất.\nLeader: Nghỉ ngơi tí đi r mai mình bắt đầu dự án mới nhé.\nAn: Ok sếp!",
+    "summary": "Dự án X đã hoàn thành thành công và nhận được phản hồi tốt từ khách hàng. Leader thông báo sẽ tổ chức tiệc liên hoan cho cả nhóm vào tối thứ Sáu tại quán cũ để ăn mừng.",
+    "difficulty": "Easy - Positive wrap-up"
+  }
+]
